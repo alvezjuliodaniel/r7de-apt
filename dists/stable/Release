@@ -2,19 +2,19 @@ Origin: R7DE
 Label: R7DE
 Suite: stable
 Codename: trixie
-Date: Sat, 12 Dec 2026 07:35:35 UTC
+Date: Sat, 12 Dec 2026 08:14:45 UTC
 Architectures: amd64
 Components: main
 Description: Escritorio R7DE para Debian 13 (trixie)
 MD5Sum:
- 2dde1c712481f55ffdfb1e8f78ae9b8f 9853 main/binary-amd64/Packages
- c17bb25cec9c6800ef0d7e416a0eed61 4244 main/binary-amd64/Packages.gz
+ 8a3adc24073071183fa9916019164d67 9853 main/binary-amd64/Packages
+ c494352764300fb460ed6ddf25bb92aa 4243 main/binary-amd64/Packages.gz
  03ee910e3ecc3a98afa6176b0db5715a 130 main/binary-amd64/Release
 SHA1:
- 2b9182682bc71a39ba9a1cfb8a5757c43dcdc0b0 9853 main/binary-amd64/Packages
- 48cc5ad74f00620392ffbdf038ef0a8849b5301f 4244 main/binary-amd64/Packages.gz
+ 959f68b5659ba6be1fb893c379d6708422af2bf7 9853 main/binary-amd64/Packages
+ 2baab59f6cd02f399cb0d13ed1c668b7e93cf16d 4243 main/binary-amd64/Packages.gz
  373f7ea77767498f3d9fa83582839968f2973661 130 main/binary-amd64/Release
 SHA256:
- 38bf93fdae54d2a998bac0b3218b780591829e9835016d98383cf8fa2259acdf 9853 main/binary-amd64/Packages
- e8d70c334401a87be9cb78f84ec5391c4ebd9db2e658b08b851f1d4ae1c0f8c9 4244 main/binary-amd64/Packages.gz
+ 5fc2c088c9775c7b7501e52e5eae98e1099c80aa5b687e06da8450faad3365a8 9853 main/binary-amd64/Packages
+ 16562561d9bc72708f9c0b6ae0ae1215bf70afcd436aaa7b76bb6a7a5b83d004 4243 main/binary-amd64/Packages.gz
  761c6b759255a642fd7327e07fb082ab7c37c883fc9cfcbbf6cdf4aabd9010f4 130 main/binary-amd64/Release
