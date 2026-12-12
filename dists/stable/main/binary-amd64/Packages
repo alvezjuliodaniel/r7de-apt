@@ -1,21 +1,21 @@
 Package: r7de
-Version: 0.1.44-1
+Version: 0.1.45-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 25463
+Installed-Size: 25828
 Depends: dbus-user-session, fonts-noto-core, labwc (>= 0.8), libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), shared-mime-info, systemd, tar, x11-xserver-utils, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xdg-utils, xwayland
-Recommends: foot | x-terminal-emulator, pipewire-bin | pulseaudio-utils, hicolor-icon-theme, adwaita-icon-theme, pipewire-pulse | pulseaudio, upower, network-manager, swaylock, swayidle, lxpolkit | polkit-kde-agent-1 | mate-polkit | lxqt-policykit, gnome-keyring, libpam-gnome-keyring, libglib2.0-bin, dconf-gsettings-backend | gsettings-backend, qt6-gtk-platformtheme, qt5-gtk-platformtheme, at-spi2-core, power-profiles-daemon, wlopm, pci.ids, usb.ids, kmod, udisks2, wl-clipboard, avahi-daemon, avahi-utils, gvfs-backends, fdisk, e2fsprogs, dosfstools, exfatprogs, ntfs-3g, accountsservice
+Recommends: foot | x-terminal-emulator, pipewire-bin | pulseaudio-utils, hicolor-icon-theme, adwaita-icon-theme, pipewire-pulse | pulseaudio, upower, network-manager, swaylock, swayidle, lxpolkit | polkit-kde-agent-1 | mate-polkit | lxqt-policykit, gnome-keyring, libpam-gnome-keyring, libglib2.0-bin, dconf-gsettings-backend | gsettings-backend, qt6-gtk-platformtheme, qt5-gtk-platformtheme, at-spi2-core, power-profiles-daemon, wlopm, pci.ids, usb.ids, kmod, udisks2, wl-clipboard, avahi-daemon, avahi-utils, gvfs-backends, fdisk, e2fsprogs, dosfstools, exfatprogs, ntfs-3g, accountsservice, locales, systemd-timesyncd | time-daemon
 Suggests: smbclient, ufw, timeshift | backintime-qt | deja-dup, r7de-apps, pavucontrol | pavucontrol-qt, network-manager-gnome, libnotify-bin, pcmanfm-qt, featherpad, lximage-qt, mpv, firefox-esr
 Breaks: r7de-apps (<< 0.1.38)
 Replaces: r7de-apps (<< 0.1.38)
 Provides: notification-daemon
 Priority: optional
 Section: x11
-Filename: pool/main/r/r7de/r7de_0.1.44-1_amd64.deb
-Size: 5591996
-SHA256: fbf5afc6c427f25711becfa70a8aa03aa5d7d3f5ebf0345996579c52485736a6
-SHA1: ee3bd1bbadd8e8bd70c32297408b777192b953df
-MD5sum: 243d0be9cd840acf9679e75010c45b03
+Filename: pool/main/r/r7de/r7de_0.1.45-1_amd64.deb
+Size: 5869208
+SHA256: 967edc40d5e4a4a7e90b2bed314c78d77f9c8f013afb3409947bdffad45241a7
+SHA1: b17c5771947887183d7e0162e81d3e220fe2d1bf
+MD5sum: 6b7eee52cc3cefda7fbda50366847ec3
 Description: Escritorio R7DE: entorno con comportamiento de Windows 7, sobre Wayland
  R7DE replica la disposición y el comportamiento del escritorio de Windows 7
  sobre Wayland, escrito en Rust y pensado para poca RAM. Abre cualquier
@@ -32,20 +32,20 @@ Description: Escritorio R7DE: entorno con comportamiento de Windows 7, sobre Way
  Propiedades, Opciones de carpeta).
 
 Package: r7de-apps
-Version: 0.1.44-1
+Version: 0.1.45-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 18844
+Installed-Size: 18839
 Depends: libc6 (>= 2.34), libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, xdg-desktop-portal-gtk, fonts-dejavu-core | fonts-noto-mono, wl-clipboard
 Enhances: r7de
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7de-apps/r7de-apps_0.1.44-1_amd64.deb
-Size: 3333204
-SHA256: 7bc9d5f0d21afb96b48afbb073b20c2c1d9ff189c1273a7bcad1c1d1f9e9c8a0
-SHA1: 15bf89dd27c241b5c9963a442700c3c6dbeadbf2
-MD5sum: 87d6f8f7bf84f696d80bb3d63c534569
+Filename: pool/main/r/r7de-apps/r7de-apps_0.1.45-1_amd64.deb
+Size: 3330424
+SHA256: 9f750408f12b1cbd764a0c84b3933fa4ab7c78916b223c826ffbcdddff1facf9
+SHA1: 9e44ed481e1ebe56362db5c5cf4741098b7e1901
+MD5sum: 40d077f604c20366ee14e522e8ad61cb
 Description: Aplicaciones propias de R7DE: Explorador de archivos, Bloc de notas,
  Calculadora, Administrador de tareas, Visualizador de fotos, Recortes, Paint y
  Juegos
@@ -100,19 +100,19 @@ Description: Clave GPG del repositorio apt de R7DE
  nueva de este paquete la reemplaza sin tocar nada a mano.
 
 Package: r7de-comp
-Version: 0.1.44-1
+Version: 0.1.45-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 9324
-Depends: libc6 (>= 2.39), libegl1, libgbm1 (>= 21.3.0~rc1), libinput10 (>= 1.19.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), r7de (>= 0.1.44), xwayland
+Installed-Size: 9322
+Depends: libc6 (>= 2.39), libegl1, libgbm1 (>= 21.3.0~rc1), libinput10 (>= 1.19.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), r7de (>= 0.1.45), xwayland
 Recommends: seatd | systemd, libgl1-mesa-dri, libegl-mesa0
 Priority: optional
 Section: x11
-Filename: pool/main/r/r7de-comp/r7de-comp_0.1.44-1_amd64.deb
-Size: 2600804
-SHA256: 9b18247d983ceb318aff1112a8273499a36ab96237906c7b02e2926231c371fc
-SHA1: f962af0f048f92aba61bd2ec5a607eaa7b3d4324
-MD5sum: 16f54afc156ce97e6cdcf35750a09291
+Filename: pool/main/r/r7de-comp/r7de-comp_0.1.45-1_amd64.deb
+Size: 2599408
+SHA256: 6025771ba23ee05fa1c07337bad3137a3e9bce22cc2489c659c8369c04b6f971
+SHA1: fd3d4df4f7e5b819c921cd58d5977d724f00ec2b
+MD5sum: 5b2865b586536f3f7e6cc4c2d367cef9
 Description: Compositor propio de R7DE (experimental), sobre smithay con XWayland
  r7-comp es el compositor Wayland propio de R7DE, escrito en Rust sobre smithay,
  con XWayland para las aplicaciones X11. Lee la misma configuración que labwc
@@ -124,19 +124,19 @@ Description: Compositor propio de R7DE (experimental), sobre smithay con XWaylan
  inicio; la entrada «R7DE» sigue usando labwc.
 
 Package: r7de-full
-Version: 0.1.44-1
+Version: 0.1.45-1
 Architecture: all
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Depends: r7de (>= 0.1.44), r7de-apps (>= 0.1.44), foot | x-terminal-emulator, pipewire-pulse | pulseaudio, upower, network-manager, swaylock, swayidle, lxpolkit | polkit-kde-agent-1 | mate-polkit | lxqt-policykit, gnome-keyring, libpam-gnome-keyring, hicolor-icon-theme, adwaita-icon-theme
+Depends: r7de (>= 0.1.45), r7de-apps (>= 0.1.45), foot | x-terminal-emulator, pipewire-pulse | pulseaudio, upower, network-manager, swaylock, swayidle, lxpolkit | polkit-kde-agent-1 | mate-polkit | lxqt-policykit, gnome-keyring, libpam-gnome-keyring, hicolor-icon-theme, adwaita-icon-theme
 Recommends: r7de-archive-keyring, pavucontrol | pavucontrol-qt, network-manager-gnome, libnotify-bin, mpv, firefox-esr | firefox | chromium, qt6-gtk-platformtheme, qt5-gtk-platformtheme, at-spi2-core
 Suggests: lximage-qt
 Priority: optional
 Section: metapackages
-Filename: pool/main/r/r7de-full/r7de-full_0.1.44-1_all.deb
-Size: 2136
-SHA256: 26952189cfa2e048d48301bff03423c3e6b77090a0e8110e0890a1bea87b7612
-SHA1: acd8df2036e7c93ef7f84e454abddb78b131d859
-MD5sum: 39adb95a18e5d7443b0baddbf780abf1
+Filename: pool/main/r/r7de-full/r7de-full_0.1.45-1_all.deb
+Size: 2144
+SHA256: 3262fe84443f7d4689392b6b9d4430e71cc502984dd37b76572f82612da03fe6
+SHA1: 28ac14a22df49016e9d254459f7506f4ced2950c
+MD5sum: e078ff915d49d44feaba14849c6be53f
 Description: Escritorio R7DE completo: sesión, apps propias y programas recomendados
  Instala el escritorio R7DE con sus aplicaciones propias y los programas que
  completan la experiencia: volumen, redes, bloqueo de pantalla, llavero,
@@ -144,18 +144,18 @@ Description: Escritorio R7DE completo: sesión, apps propias y programas recomen
  el Visualizador de fotos propio no abre.
 
 Package: r7de-greeter
-Version: 0.1.44-1
+Version: 0.1.45-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 2903
-Depends: greetd, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), r7de-comp (>= 0.1.44)
+Depends: greetd, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), r7de-comp (>= 0.1.45)
 Priority: optional
 Section: x11
-Filename: pool/main/r/r7de-greeter/r7de-greeter_0.1.44-1_amd64.deb
-Size: 1066904
-SHA256: ff5799abc8ed9d4b4af6f7a4fc9e3d4a6f5c0bbfcaec7284490f829e3bd370af
-SHA1: 9ddec058ee36c0574551fd86ffc4c6e25478c378
-MD5sum: b5518fba9874cd378631d705c72a2dcf
+Filename: pool/main/r/r7de-greeter/r7de-greeter_0.1.45-1_amd64.deb
+Size: 1066628
+SHA256: 87acc5ec64ccd5d398c147ba3edd7dc0a026d2f3b06c599c9e4c030ecb5befd6
+SHA1: b5e00c3ecdf7cbbac0816630f09d521ca6f73ab0
+MD5sum: cc87a50799a9b344002c58d9889502b8
 Description: Pantalla de inicio de sesión de R7DE para greetd
  r7-greeter es la pantalla de inicio de sesión de R7DE: muestra los usuarios
  sobre el fondo del escritorio, pide la contraseña, deja elegir la sesión y
