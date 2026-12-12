@@ -2,28 +2,19 @@ Origin: R7DE
 Label: R7DE
 Suite: stable
 Codename: trixie
-Date: Sat, 12 Dec 2026 03:23:18 UTC
-Architectures: amd64 arm64
+Date: Sat, 12 Dec 2026 03:29:18 UTC
+Architectures: amd64
 Components: main
 Description: Escritorio R7DE para Debian 13 (trixie)
 MD5Sum:
- c57f8e19b1990a5c187c1e618ba59178 9748 main/binary-amd64/Packages
- 94e45dca4a310351fa10a948969ecf00 4196 main/binary-amd64/Packages.gz
+ 3752ba0557d46d76ee18299ba6e9beca 9748 main/binary-amd64/Packages
+ 2e85c9e83237bed777718ca89aaf1406 4199 main/binary-amd64/Packages.gz
  03ee910e3ecc3a98afa6176b0db5715a 130 main/binary-amd64/Release
- 55ce20b530d5c663316d7075519a9b97 9734 main/binary-arm64/Packages
- 52bce18d384e58416e6f51deff0f9fe0 4180 main/binary-arm64/Packages.gz
- 867b7a24469dbd4e0c291c96bc2d512b 130 main/binary-arm64/Release
 SHA1:
- 28f1d56a3b8057ae5e073dda4bff7b382928d2c9 9748 main/binary-amd64/Packages
- 4d8adc8e88f2a56564724f94156f2d70bb17287c 4196 main/binary-amd64/Packages.gz
+ 6d741e674ad51045a0e261f4e7d8ea10a752188a 9748 main/binary-amd64/Packages
+ 4fadeffae6e23986b815f9f8c9c81a3436e764af 4199 main/binary-amd64/Packages.gz
  373f7ea77767498f3d9fa83582839968f2973661 130 main/binary-amd64/Release
- 99456cf5adc539025aff70ed0a3402336ec773c8 9734 main/binary-arm64/Packages
- 5c6b2363daa0cadd0b49692363f77f306c9d31af 4180 main/binary-arm64/Packages.gz
- 3d2245763e03aa83110239aa9cdaea901df5b878 130 main/binary-arm64/Release
 SHA256:
- 12998c7de4261d33eee9001dfcb1d3101ef5813d82e54bbffd535df0d5a3a909 9748 main/binary-amd64/Packages
- 0478808843899ec969f293fef247def91b746bf5b527addbb34fb7eb56d672bd 4196 main/binary-amd64/Packages.gz
+ 7e585106c4cc0c1e9b02b643290360b9bc3d9253d70a48bcc76b0b1d7a551bc3 9748 main/binary-amd64/Packages
+ fd93747905103b06f6158c0b26b6bb87090168330703692c63935c5694a4ac2d 4199 main/binary-amd64/Packages.gz
  761c6b759255a642fd7327e07fb082ab7c37c883fc9cfcbbf6cdf4aabd9010f4 130 main/binary-amd64/Release
- 0d9409ebfa823e660edba6bfba15183ba89ab804af815075c6a0295b5563694f 9734 main/binary-arm64/Packages
- 662c8b597b9a5253fa2237be54f00aaac9152853fe3839beda83408b7ffa54be 4180 main/binary-arm64/Packages.gz
- f5c8ca3c786d56e7346932e867ecd5029b81af9a93ed662049abade13b1b9eec 130 main/binary-arm64/Release

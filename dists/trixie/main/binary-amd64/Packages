@@ -83,16 +83,16 @@ Description: Aplicaciones propias de R7DE: Explorador de archivos, Bloc de notas
  clic, deshacer y estadísticas. Naipes y dibujos propios.
 
 Package: r7de-archive-keyring
-Version: 2
+Version: 3
 Architecture: all
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Priority: optional
 Section: misc
-Filename: pool/main/r/r7de-archive-keyring/r7de-archive-keyring_2_all.deb
-Size: 2344
-SHA256: 25d683604518d084e345ef18910756a17b8f7b6aa15f4acc2d00125f3baef62c
-SHA1: cafd2bab7861a967215d0adce01a458a3049736a
-MD5sum: b4b3cf8586eaa0170be036fee32652b2
+Filename: pool/main/r/r7de-archive-keyring/r7de-archive-keyring_3_all.deb
+Size: 2340
+SHA256: 5152fd995f9816202d50d26cd5b792c94d411c53752a8400703abb165ead7338
+SHA1: 20fb102a5308f1f638c5f20a776cc2b98c36991d
+MD5sum: 751882aff52fd2e599d26d718a3fa909
 Description: Clave GPG del repositorio apt de R7DE
  Instala la clave pública con la que se firma el repositorio de R7DE en
  /usr/share/keyrings/r7de-archive-keyring.gpg, la que nombra Signed-By en
@@ -134,9 +134,9 @@ Priority: optional
 Section: metapackages
 Filename: pool/main/r/r7de-full/r7de-full_0.1.22-1_all.deb
 Size: 2140
-SHA256: d9d19091772bea234dead29cad700c4826b7a7ae0e4f59cdc099f4448635eafc
-SHA1: d8d7d94acf2c4ce02a6409cd9d163f86302ab96d
-MD5sum: 18d3e447309ed7b63c76331bf89f6a62
+SHA256: 86f8217c854b642c94a3dd4706e5dfc7b0d6946c635797ae213467a151f4c4e8
+SHA1: e85b4ec5769ed1fda95fa8f62e84c0d7a13873e7
+MD5sum: 4a6881d6fdc09225c80889c5445d5e61
 Description: Escritorio R7DE completo: sesión, apps propias y programas recomendados
  Instala el escritorio R7DE con sus aplicaciones propias y los programas que
  completan la experiencia: volumen, redes, bloqueo de pantalla, llavero,

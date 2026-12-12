@@ -1,7 +1,7 @@
 # Repositorio apt de R7DE
 
 Paquetes .deb de [R7DE](https://github.com/alvezjuliodaniel/r7de) para
-Debian 13 (trixie), amd64 y arm64. Este repositorio guarda solo el árbol
+Debian 13 (trixie), amd64. Este repositorio guarda solo el árbol
 que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 
 | Paquete | Qué instala |
@@ -37,7 +37,7 @@ Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`
 
 Desde la 0.1.22 el repositorio se firma con esta clave nueva (la de la
 0.1.0, F50C…D338, se perdió). Si ya tenías instalado `r7de-archive-keyring`
-versión 1, `apt update` va a rechazar el repositorio: volvé a instalarlo
+versión 1 o 2, `apt update` va a rechazar el repositorio: volvé a instalarlo
 bajando el .deb como en «Instalar».
 
 Versiones: `0.1.N`, donde N es la etapa del plan que trae los cambios.
@@ -47,8 +47,8 @@ Versiones: `0.1.N`, donde N es la etapa del plan que trae los cambios.
 Desde el código de r7de, con la clave privada en el llavero:
 
 ```sh
-scripts/build-deb.sh && SYSROOT=... scripts/build-deb-arm64.sh
-KEYVERSION=2 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
+NATIVE=1 scripts/build-deb.sh
+KEYVERSION=3 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
 REPO=/tmp/repo FIRMA=7E0F1CA9293F3904799ED7A7FD86DA7B882435EA scripts/repo-publicar.sh <los .deb>
 ```
 
