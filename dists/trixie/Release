@@ -2,28 +2,28 @@ Origin: R7DE
 Label: R7DE
 Suite: stable
 Codename: trixie
-Date: Fri, 11 Dec 2026 23:50:22 UTC
+Date: Sat, 12 Dec 2026 03:23:18 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Escritorio R7DE para Debian 13 (trixie)
 MD5Sum:
- 627840582c4e3a17fae4b7d980a97d50 9734 main/binary-amd64/Packages
- e91d24fc8ea22c58e225b84d33619cfe 4190 main/binary-amd64/Packages.gz
+ c57f8e19b1990a5c187c1e618ba59178 9748 main/binary-amd64/Packages
+ 94e45dca4a310351fa10a948969ecf00 4196 main/binary-amd64/Packages.gz
  03ee910e3ecc3a98afa6176b0db5715a 130 main/binary-amd64/Release
- aa4a3ad05805592e8c66416439e082e0 9720 main/binary-arm64/Packages
- dce282029d7f29b3e4fecae657a3fbb9 4181 main/binary-arm64/Packages.gz
+ 55ce20b530d5c663316d7075519a9b97 9734 main/binary-arm64/Packages
+ 52bce18d384e58416e6f51deff0f9fe0 4180 main/binary-arm64/Packages.gz
  867b7a24469dbd4e0c291c96bc2d512b 130 main/binary-arm64/Release
 SHA1:
- 6c9b004bbc9729b3d226e99a9afc39d3d153be1f 9734 main/binary-amd64/Packages
- 947e75f31e17edca0edaa2e332e5f476e06f0a17 4190 main/binary-amd64/Packages.gz
+ 28f1d56a3b8057ae5e073dda4bff7b382928d2c9 9748 main/binary-amd64/Packages
+ 4d8adc8e88f2a56564724f94156f2d70bb17287c 4196 main/binary-amd64/Packages.gz
  373f7ea77767498f3d9fa83582839968f2973661 130 main/binary-amd64/Release
- b4cf15f4a474658d8e09e5e4dd837d12bf8fd790 9720 main/binary-arm64/Packages
- 1d22af681f495a5ee7db81ce18f26c6effc831e8 4181 main/binary-arm64/Packages.gz
+ 99456cf5adc539025aff70ed0a3402336ec773c8 9734 main/binary-arm64/Packages
+ 5c6b2363daa0cadd0b49692363f77f306c9d31af 4180 main/binary-arm64/Packages.gz
  3d2245763e03aa83110239aa9cdaea901df5b878 130 main/binary-arm64/Release
 SHA256:
- a861d48271ad726cc799cbf203a8883a7e41d2cdb783c9b3b6efd8f3284e1362 9734 main/binary-amd64/Packages
- be9b2ca3ae32b9cb9c4a988d07aad6c916aea5abb9994a09583905a36f2d50db 4190 main/binary-amd64/Packages.gz
+ 12998c7de4261d33eee9001dfcb1d3101ef5813d82e54bbffd535df0d5a3a909 9748 main/binary-amd64/Packages
+ 0478808843899ec969f293fef247def91b746bf5b527addbb34fb7eb56d672bd 4196 main/binary-amd64/Packages.gz
  761c6b759255a642fd7327e07fb082ab7c37c883fc9cfcbbf6cdf4aabd9010f4 130 main/binary-amd64/Release
- d5c662d922b6b42c6e2c086d43f3cb8651ecc163138603e8e5f909bd0ec16fe4 9720 main/binary-arm64/Packages
- f56f714ffb7ef07df45b7b7abe2e35a7a5db31545c20b401a741e4d394993d59 4181 main/binary-arm64/Packages.gz
+ 0d9409ebfa823e660edba6bfba15183ba89ab804af815075c6a0295b5563694f 9734 main/binary-arm64/Packages
+ 662c8b597b9a5253fa2237be54f00aaac9152853fe3839beda83408b7ffa54be 4180 main/binary-arm64/Packages.gz
  f5c8ca3c786d56e7346932e867ecd5029b81af9a93ed662049abade13b1b9eec 130 main/binary-arm64/Release
