@@ -32,20 +32,20 @@ Description: Escritorio R7DE: entorno con comportamiento de Windows 7, sobre Way
  Propiedades, Opciones de carpeta).
 
 Package: r7de-apps
-Version: 0.1.49-1
+Version: 0.1.50-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 18906
+Installed-Size: 18908
 Depends: libc6 (>= 2.34), libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, xdg-desktop-portal-gtk, fonts-dejavu-core | fonts-noto-mono, wl-clipboard
 Enhances: r7de
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7de-apps/r7de-apps_0.1.49-1_amd64.deb
-Size: 3339328
-SHA256: ec200a1ffee21f47886b1d785869dbb8a6f956a7ffc3c76b7ecac81c7043437e
-SHA1: 43079ce6b550b03d595ff67a8d0afce59f74f280
-MD5sum: 73141229d6aa0f831820be5bdb80471a
+Filename: pool/main/r/r7de-apps/r7de-apps_0.1.50-1_amd64.deb
+Size: 3340512
+SHA256: d7cfb533855f63c381f645c71d9b7f09c3ba848eecedd9a7f9a75c08fc5d2a60
+SHA1: 3719e3afb1b456f087f97ca1132417212ecdcc7d
+MD5sum: 9a76f4bb69cd4f6af843c81e72dd44f5
 Description: Aplicaciones propias de R7DE: Explorador de archivos, Bloc de notas,
  Calculadora, Administrador de tareas, Visualizador de fotos, Recortes, Paint y
  Juegos
