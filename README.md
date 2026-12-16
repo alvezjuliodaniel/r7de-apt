@@ -29,7 +29,7 @@ sudo apt install r7de-full
 ## Clave de firma
 
 ```
-7E0F 1CA9 293F 3904 799E  D7A7 FD86 DA7B 8824 35EA
+7223 0965 E33A DA1D B7AE  5B4B 830D 4CDC 0E98 3785
 R7DE Repositorio, ed25519, solo firma, vence 2029-12-11
 ```
 
@@ -49,7 +49,7 @@ Desde el código de r7de, con la clave privada en el llavero:
 ```sh
 NATIVE=1 scripts/build-deb.sh
 KEYVERSION=3 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
-REPO=/tmp/repo FIRMA=7E0F1CA9293F3904799ED7A7FD86DA7B882435EA scripts/repo-publicar.sh <los .deb>
+REPO=/tmp/repo FIRMA=72230965E33ADA1DB7AE5B4B830D4CDC0E983785 scripts/repo-publicar.sh <los .deb>
 ```
 
 Después copiar `dists/`, `pool/` y `r7de-archive-keyring.*` de `/tmp/repo` a
