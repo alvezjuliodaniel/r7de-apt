@@ -8,7 +8,7 @@ que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 |---|---|
 | `r7de-full` | todo: escritorio, aplicaciones y recomendados |
 | `r7de` | escritorio (barra, menú Inicio, escritorio, panel de control) |
-| `r7de-apps` | Bloc de notas, Explorador, Calculadora, Paint, Recortes y otras |
+| `r7de-apps` | Bloc de notas, Calculadora, Paint, Recortes, Editor del Registro y otras |
 | `r7de-comp` | compositor propio r7-comp (sesión experimental) |
 | `r7de-greeter` | pantalla de inicio de sesión sobre greetd |
 | `r7de-archive-keyring` | clave de este repositorio y el origen de apt |
@@ -29,16 +29,16 @@ sudo apt install r7de-full
 ## Clave de firma
 
 ```
-7223 0965 E33A DA1D B7AE  5B4B 830D 4CDC 0E98 3785
-R7DE Repositorio, ed25519, solo firma, vence 2029-12-11
+BA2D DC21 1923 2986 A46F  1C48 0F78 9726 B122 04F0
+R7DE Repositorio, ed25519, solo firma, vence 2029-12-16
 ```
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
-Desde la 0.1.22 el repositorio se firma con esta clave nueva (la de la
-0.1.0, F50C…D338, se perdió). Si ya tenías instalado `r7de-archive-keyring`
-versión 1 o 2, `apt update` va a rechazar el repositorio: volvé a instalarlo
-bajando el .deb como en «Instalar».
+Desde la 0.1.52 el repositorio se firma con esta clave nueva (r7de-archive-keyring
+versión 5). Si tenías instalada una versión anterior del paquete de la clave,
+`apt update` va a rechazar el repositorio: volvé a instalarlo bajando el .deb
+como en «Instalar».
 
 Versiones: `0.1.N`, donde N es la etapa del plan que trae los cambios.
 
@@ -48,8 +48,8 @@ Desde el código de r7de, con la clave privada en el llavero:
 
 ```sh
 NATIVE=1 scripts/build-deb.sh
-KEYVERSION=3 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
-REPO=/tmp/repo FIRMA=72230965E33ADA1DB7AE5B4B830D4CDC0E983785 scripts/repo-publicar.sh <los .deb>
+KEYVERSION=5 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
+REPO=/tmp/repo FIRMA=BA2DDC2119232986A46F1C480F789726B12204F0 scripts/repo-publicar.sh <los .deb>
 ```
 
 Después copiar `dists/`, `pool/` y `r7de-archive-keyring.*` de `/tmp/repo` a
