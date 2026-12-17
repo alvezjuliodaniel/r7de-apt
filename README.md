@@ -10,6 +10,9 @@ que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 | `r7de` | escritorio (barra, menú Inicio, escritorio, panel de control) |
 | `r7de-apps` | Bloc de notas, Calculadora, Paint, Recortes, Editor del Registro, Instalador, Programas y características y otras |
 | `r7-cmd` | Símbolo del sistema (terminal de R7DE, reemplaza a foot) |
+| `r7-pdf` | Visor de PDF con pestañas (lo instala r7de-apps) |
+| `r7-mediaplayer` | Reproductor multimedia con Biblioteca y En reproducción (lo instala r7de-apps) |
+| `r7-winrun` | abre programas de Windows (.exe, .msi) con Wine, uno por prefijo (r7de-apps lo recomienda) |
 | `r7de-comp` | compositor propio r7-comp (sesión experimental) |
 | `r7de-greeter` | pantalla de inicio de sesión sobre greetd |
 | `r7de-archive-keyring` | clave de este repositorio y el origen de apt |
@@ -30,14 +33,14 @@ sudo apt install r7de-full
 ## Clave de firma
 
 ```
-BF22 A535 BB76 67BC 8E28  65E2 8C75 F507 722B 3B4F
-R7DE Repositorio, ed25519, solo firma, vence 2029-12-17
+3109 5B4D 2EA3 107E 1C6F  67D5 6725 5D85 3694 A9F3
+R7DE Repositorio, ed25519, solo firma, vence 2029-12-16
 ```
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
-Desde la 0.1.53 el repositorio se firma con esta clave nueva (r7de-archive-keyring
-versión 6). Si tenías instalada una versión anterior del paquete de la clave,
+Desde la 0.1.54 el repositorio se firma con esta clave nueva (r7de-archive-keyring
+versión 7). Si tenías instalada una versión anterior del paquete de la clave,
 `apt update` va a rechazar el repositorio: volvé a instalarlo bajando el .deb
 como en «Instalar».
 
@@ -49,8 +52,8 @@ Desde el código de r7de, con la clave privada en el llavero:
 
 ```sh
 NATIVE=1 scripts/build-deb.sh
-KEYVERSION=6 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
-REPO=/tmp/repo FIRMA=BF22A535BB7667BC8E2865E28C75F507722B3B4F scripts/repo-publicar.sh <los .deb>
+KEYVERSION=7 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
+REPO=/tmp/repo FIRMA=31095B4D2EA3107E1C6F67D567255D853694A9F3 scripts/repo-publicar.sh <los .deb>
 ```
 
 Después copiar `dists/`, `pool/` y `r7de-archive-keyring.*` de `/tmp/repo` a
