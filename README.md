@@ -33,14 +33,14 @@ sudo apt install r7de-full
 ## Clave de firma
 
 ```
-D629 C93A 8079 A27E AA76  4DF0 8840 80AD 95C8 45A1
+7D6B 8599 C6EC 1D70 3121  561E E189 809A D1DE 51F5
 R7DE Repositorio, ed25519, solo firma, vence 2029-12-16
 ```
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
-Desde la 0.1.58 el repositorio se firma con esta clave nueva (r7de-archive-keyring
-versión 10). Si tenías instalada una versión anterior del paquete de la clave,
+Desde la 0.1.61 el repositorio se firma con esta clave nueva (r7de-archive-keyring
+versión 11). Si tenías instalada una versión anterior del paquete de la clave,
 `apt update` va a rechazar el repositorio: vuelva a instalarlo bajando el .deb
 como en «Instalar».
 
@@ -52,8 +52,8 @@ Desde el código de r7de, con la clave privada en el llavero:
 
 ```sh
 NATIVE=1 scripts/build-deb.sh
-KEYVERSION=10 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
-REPO=/tmp/repo FIRMA=D629C93A8079A27EAA764DF0884080AD95C845A1 scripts/repo-publicar.sh <los .deb>
+KEYVERSION=11 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
+REPO=/tmp/repo FIRMA=7D6B8599C6EC1D703121561EE189809AD1DE51F5 scripts/repo-publicar.sh <los .deb>
 ```
 
 Después copiar `dists/`, `pool/` y `r7de-archive-keyring.*` de `/tmp/repo` a
