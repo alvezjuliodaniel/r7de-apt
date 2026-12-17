@@ -42,7 +42,7 @@ R7DE Repositorio, ed25519, solo firma, vence 2029-12-17
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
-Desde la 0.1.63 el repositorio se firma con esta clave nueva (r7de-archive-keyring
+Desde la 0.1.63 (y en la 0.1.64) el repositorio se firma con esta clave nueva (r7de-archive-keyring
 versión 13). Si tenías instalada una versión anterior del paquete de la clave,
 `apt update` va a rechazar el repositorio: vuelva a instalarlo bajando el .deb
 como en «Instalar».
