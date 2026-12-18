@@ -1,17 +1,17 @@
 Package: r7-appwiz
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3881
+Installed-Size: 3882
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), r7-installer (>= 0.1.58), r7de (>= 0.1.58)
 Suggests: flatpak
 Priority: optional
 Section: admin
-Filename: pool/main/r/r7-appwiz/r7-appwiz_0.1.65-1_amd64.deb
-Size: 1351996
-SHA256: 166254aa38619527279c5614cfe1233dfde1fb6cd3ebed185b6359910882ed8f
-SHA1: 8b2f0df80551d25f4f82da63e8260f7837b8195b
-MD5sum: e851819e5a2c82a0dcf826c548812057
+Filename: pool/main/r/r7-appwiz/r7-appwiz_0.1.68-1_amd64.deb
+Size: 1352016
+SHA256: a9275fbbd59466110e15fffddda8976bec4c6ae20d62a2870945c7f3f3124dd2
+SHA1: 87ba19a6ac1eb68613c6a5d55e485a9668f6e0ad
+MD5sum: 249a7c9918270c12133543562851bd8f
 Description: Programas y características de R7DE
  «Programas y características» de R7DE: lista los programas instalados
  (paquetes .deb con entrada en el menú, incluidas las apps de R7DE, y apps
@@ -19,18 +19,18 @@ Description: Programas y características de R7DE
  permite desinstalarlos o repararlos. Se abre desde el Panel de control.
 
 Package: r7-bt
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3829
+Installed-Size: 3830
 Depends: bluez, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-bt/r7-bt_0.1.65-1_amd64.deb
-Size: 1275668
-SHA256: 819d0c85aa56f2ad495ec186262fc18d167e3b20cbdd64147522c5f5371912f6
-SHA1: d935a2e9fc7a033bfee6d8179a3c7691bbeaeb7d
-MD5sum: 589b9e013dce1e6f5cb5c4fd311604b2
+Filename: pool/main/r/r7-bt/r7-bt_0.1.68-1_amd64.deb
+Size: 1276140
+SHA256: a121800b8bff0fb77c9c2f9fcc7fdf1d4f83f6c1bcf9f62271668976b5c67ae9
+SHA1: 1ef13d7af0ebc5802cf84627b1c207166752995c
+MD5sum: 60c7c905ca2c562575839876dd9631cc
 Description: Bluetooth de R7DE: icono de la bandeja, menú y Dispositivos Bluetooth (como en
  Windows 7)
  Bluetooth de R7DE: icono en la bandeja con el menú de Windows 7 (Agregar un
@@ -39,41 +39,41 @@ Description: Bluetooth de R7DE: icono de la bandeja, menú y Dispositivos Blueto
  por D-Bus. Reemplaza a blueman.
 
 Package: r7-calc
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 2631
+Installed-Size: 2632
 Depends: libc6 (>= 2.34), libxkbcommon0 (>= 0.5.0)
 Recommends: wl-clipboard
 Breaks: r7de-apps (<< 0.1.51)
 Replaces: r7de-apps (<< 0.1.51)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-calc/r7-calc_0.1.65-1_amd64.deb
-Size: 901604
-SHA256: fbf1c608277ad0ed818198457f2c562689a551e8c0817daaa77c8e606148eb7c
-SHA1: dddfd774a5cdad99d9cd99cd764b5bc54d740a9d
-MD5sum: 1f0299f84e84c564cc5a9a6ad7a2b038
+Filename: pool/main/r/r7-calc/r7-calc_0.1.68-1_amd64.deb
+Size: 902084
+SHA256: c11f83774a02d7986f9dfe04a7784a4a7646ad35d0b5c22514ce178c68356d7c
+SHA1: ef6490d5eba4e410dc4a83abfe437bd573a35c8c
+MD5sum: 076824d206d4b78752ec0247ba0a3e32
 Description: Calculadora de R7DE
  Calculadora (r7-calc): vista Estándar con raíz, porcentaje, inversa, cambio
  de signo y memoria; agrupación de dígitos; copiar y pegar; manejo completo
  con el teclado.
 
 Package: r7-cmd
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 2985
+Installed-Size: 2986
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), r7de (>= 0.1.58)
 Recommends: fonts-dejavu-core, ncurses-term
 Provides: x-terminal-emulator
 Priority: optional
 Section: x11
-Filename: pool/main/r/r7-cmd/r7-cmd_0.1.65-1_amd64.deb
-Size: 1029112
-SHA256: 32bd8db1d2fab889df8b52b4ed884faafd855166c36456b54d9f2103181bf731
-SHA1: 4c5d4cd46e456d20e6a3eafe06c8fefab761fc43
-MD5sum: ea62183564b4b0cfe1525dbf15df8b42
+Filename: pool/main/r/r7-cmd/r7-cmd_0.1.68-1_amd64.deb
+Size: 1030164
+SHA256: fb89ba9d98d63e7f4e758574b7b119d3634191c668823608303d71955a9ca139
+SHA1: 22d02880c73bc3562fd80ed0aa0eefc58553a7b3
+MD5sum: f2eb9372e13d7324975cbc756c614929
 Description: Símbolo del sistema de R7DE (terminal)
  Símbolo del sistema (r7-cmd) de R7DE: la terminal del escritorio, con el
  aspecto de la consola de Windows 7 (texto gris sobre negro, cursor de subrayado
@@ -85,20 +85,20 @@ Description: Símbolo del sistema de R7DE (terminal)
  reemplaza a foot como terminal de R7DE.
 
 Package: r7-games
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 2805
+Installed-Size: 2806
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Breaks: r7de-apps (<< 0.1.51)
 Replaces: r7de-apps (<< 0.1.51)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-games/r7-games_0.1.65-1_amd64.deb
-Size: 964396
-SHA256: a26dff32593a690ec6405ae947d5790cbd1ed8f19f104cd493334d90f3e547e7
-SHA1: 5e888b99ed7b655e280b757917a0b7ceb47dcf37
-MD5sum: bc66ce7258777ffcf6bcdd733244e378
+Filename: pool/main/r/r7-games/r7-games_0.1.68-1_amd64.deb
+Size: 964644
+SHA256: 9979b698575dce2bd66396ecd61cada18cd2d76b1bebcf62f73f28cf3ed2c7ef
+SHA1: 81204e3dd5e1967b17edf2d292d6167d40b9e32b
+MD5sum: 366a9e5c8592338d4ae139107a23e159
 Description: Juegos de R7DE: Buscaminas, Solitario, FreeCell y Spider
  Juegos (r7-games): Buscaminas (tres niveles, primer clic seguro, banderas y
  signos de pregunta, descubrir vecinos con clic central), Solitario (de a una o
@@ -107,19 +107,19 @@ Description: Juegos de R7DE: Buscaminas, Solitario, FreeCell y Spider
  clic, deshacer y estadísticas. Naipes y dibujos propios.
 
 Package: r7-herramientas
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 12394
+Installed-Size: 12404
 Depends: dosfstools, libarchive-tools, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), parted, r7de (>= 0.1.62), rsync, util-linux
 Recommends: wimtools, e2fsprogs
 Priority: optional
 Section: admin
-Filename: pool/main/r/r7-herramientas/r7-herramientas_0.1.65-1_amd64.deb
-Size: 2257092
-SHA256: 46bf3c3d871803b7d3403ffff1a031ab5c682c86063aae286a04faebf4be400f
-SHA1: 0cbc528cd50a1cca8a36e75b6dda755f496387a2
-MD5sum: b764002db2d87a9c855411560df4552c
+Filename: pool/main/r/r7-herramientas/r7-herramientas_0.1.68-1_amd64.deb
+Size: 2253900
+SHA256: 6086c427bb8732d5b4d4d3bfd6d7e4be21cc9af347d0ad4532dc9bb2c6ad7b4d
+SHA1: 9cb7ffae1efca9a2e0ff5f24cb54abdaaaf9fab1
+MD5sum: d0eb63bb44df46aad4a96446c953a652
 Description: Herramientas del sistema de R7DE: Optimizador, Crear USB de arranque, Restaurar
  sistema y Copias de seguridad
  Herramientas del sistema de R7DE, con el aspecto de Windows 7: el Optimizador
@@ -131,18 +131,18 @@ Description: Herramientas del sistema de R7DE: Optimizador, Crear USB de arranqu
  otra unidad.
 
 Package: r7-installer
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 3717
 Depends: apt, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), pkexec | policykit-1, r7de (>= 0.1.58)
 Priority: optional
 Section: admin
-Filename: pool/main/r/r7-installer/r7-installer_0.1.65-1_amd64.deb
-Size: 1299404
-SHA256: 205c01bdf221c2261bd469b92a7c5fb4a010dd7da96706040e1dc5145ef03868
-SHA1: 362788ee53a71879b76a428ffd50c76c72eb1eea
-MD5sum: 441c941520fbbc236ae5b2089309d96a
+Filename: pool/main/r/r7-installer/r7-installer_0.1.68-1_amd64.deb
+Size: 1299760
+SHA256: e0a4ccb7ee8264eb42d3471e8528519cd904e88209cde1aca27600d56882fa01
+SHA1: 219b7980d933105df99ce21a8ce133717267c181
+MD5sum: 3c2540fff5c2164ef29a468b274272e1
 Description: Instalador de programas de R7DE (paquetes .deb)
  Instalador de R7DE: al abrir un paquete .deb muestra un asistente clásico
  (Bienvenida, Licencia, Opciones, Progreso con «Ver detalles» y Finalizar) que
@@ -151,37 +151,37 @@ Description: Instalador de programas de R7DE (paquetes .deb)
  que usa «Programas y características».
 
 Package: r7-lector
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 9430
+Installed-Size: 9431
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-lector/r7-lector_0.1.65-1_amd64.deb
-Size: 3358332
-SHA256: 9d5e798842f05c91abb22747f8d86dc2ec7a790cc3971056b300b0f84647c6ce
-SHA1: 9cab5b333a5603c0119173fc41fe215acb433e1f
-MD5sum: 1ed4041b7be3ee40a9b870c082224955
+Filename: pool/main/r/r7-lector/r7-lector_0.1.68-1_amd64.deb
+Size: 3358924
+SHA256: c6ad38549e9817895abfdc7a789c874a106550f2be19db4261402724ff841c8d
+SHA1: 29b54785782ffe9c5765b4ffc8be426f53a30121
+MD5sum: a01501552d9c870926163ebc40917deb
 Description: Lector de PDF de R7DE: copia fiel de Sumatra PDF (Windows 7)
  Lector de PDF de R7DE, copia fiel de Sumatra PDF en Windows 7: páginas
  continuas, zoom, barra de páginas, buscador y menús. Dibuja con hayro, sin
  poppler ni pdfium.
 
 Package: r7-mediaplayer
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4465
+Installed-Size: 4467
 Depends: gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, libc6 (>= 2.39), libglib2.0-0t64 (>= 2.54.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.12.0), libxkbcommon0 (>= 0.5.0)
 Recommends: gstreamer1.0-plugins-bad, gstreamer1.0-libav, gstreamer1.0-pipewire | gstreamer1.0-pulseaudio
 Priority: optional
 Section: video
-Filename: pool/main/r/r7-mediaplayer/r7-mediaplayer_0.1.65-1_amd64.deb
-Size: 1534008
-SHA256: 4faa94a261a1cd4d8fc839f83b3d7e5ceb46e5dea6fe7322c475a03c452a2d1e
-SHA1: fa3cdcefa09ce35052f6f9a3da5f464844fb70b2
-MD5sum: d2deb538facb588591290188e0ada0cc
+Filename: pool/main/r/r7-mediaplayer/r7-mediaplayer_0.1.68-1_amd64.deb
+Size: 1534192
+SHA256: d049c2e3bd0d73202fefb9f387fefea0609798abf37ac778311776e688a65d12
+SHA1: d2b4f78baf8f3e852004bc93a7f6bdf3e2432eef
+MD5sum: f2a672aafdce93cab14de6c5e85579ee
 Description: Reproductor multimedia de R7DE
  Reproductor multimedia (r7-mediaplayer) simple, como el reproductor de Windows
  7: abre música, videos y listas .m3u, con el video en una superficie aparte,
@@ -189,21 +189,21 @@ Description: Reproductor multimedia de R7DE
  Reproduce con GStreamer.
 
 Package: r7-notepad
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3712
+Installed-Size: 3713
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, fonts-dejavu-core | fonts-noto-mono, wl-clipboard
 Breaks: r7de-apps (<< 0.1.51)
 Replaces: r7de-apps (<< 0.1.51)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-notepad/r7-notepad_0.1.65-1_amd64.deb
-Size: 1249216
-SHA256: be25dced82df6e01c7fd7639d2f1f294d732361e6254e344f169a45972a707bb
-SHA1: 2ce20f33b35b02f8887481e33da85cee625396be
-MD5sum: 1ff994255c7119a3b3d7910636fd4ae4
+Filename: pool/main/r/r7-notepad/r7-notepad_0.1.68-1_amd64.deb
+Size: 1249800
+SHA256: fc404202df75d51681b1b8d84f57e4c33780303c099ee3a25319f1ddd698bd11
+SHA1: cc9e427e288df459dddc3d8e8a2f3ebffc8d5ae8
+MD5sum: 346383a1db0ad378355dd3a384273999
 Description: Bloc de notas de R7DE
  Bloc de notas (r7-notepad): menús Archivo, Edición, Formato, Ver y Ayuda;
  buscar, reemplazar e ir a una línea; ajuste de línea; F5 inserta la hora y la
@@ -211,21 +211,21 @@ Description: Bloc de notas de R7DE
  UTF-8, UTF-16 y ANSI (Windows-1252) y conserva el formato al guardar.
 
 Package: r7-paint
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4861
+Installed-Size: 4862
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, wl-clipboard
 Breaks: r7de-apps (<< 0.1.51)
 Replaces: r7de-apps (<< 0.1.51)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-paint/r7-paint_0.1.65-1_amd64.deb
-Size: 1688908
-SHA256: fb7623a660dbc1a41cdac51a414fc1ce4015c1660464b198528ce333e5b99a56
-SHA1: 00e7e7eea5a47b011d5a0f8db90edeb1cc360ae3
-MD5sum: 64c8fe5805630ac92e225801edd82250
+Filename: pool/main/r/r7-paint/r7-paint_0.1.68-1_amd64.deb
+Size: 1689840
+SHA256: a5e3ecee8598c37c716e667f5a9a7386ada7e9b3916a2e4dc4f7b31a8ccba56c
+SHA1: 9a5ed667524283c5a20c84a2f0f575d5068dc113
+MD5sum: 8d4dc1c8fbe1133a1b889f9f40f6981b
 Description: Paint de R7DE
  Paint (r7-paint): cinta con Inicio y Ver; lápiz, pinceles (normal,
  caligrafía, aerosol, marcador), borrador, relleno, selector de color, texto,
@@ -235,7 +235,7 @@ Description: Paint de R7DE
  cuadrícula. Abre PNG, JPEG, GIF, BMP y WebP; guarda PNG, JPEG y BMP.
 
 Package: r7-photos
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 3336
@@ -245,11 +245,11 @@ Breaks: r7de-apps (<< 0.1.51)
 Replaces: r7de-apps (<< 0.1.51)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-photos/r7-photos_0.1.65-1_amd64.deb
-Size: 1174816
-SHA256: d8e952fcff790356d85e50f4cbd097e9070e0287798da53d313f9782a38cbf93
-SHA1: de2df293298755404efe1ab888bd1083761680df
-MD5sum: c1652974ca69ce98aec540944bd67cc5
+Filename: pool/main/r/r7-photos/r7-photos_0.1.68-1_amd64.deb
+Size: 1173004
+SHA256: af71fde1d912affb4817c8764690bc644f26cc243fe506c838066fe6e4c209eb
+SHA1: 773ad7aed807195f7c128c5cb50a82f03978fa90
+MD5sum: bfd0d61411fe0d50a149d886e8c610d6
 Description: Visualizador de fotos de R7DE
  Visualizador de fotos (r7-photos): PNG, JPEG, GIF, BMP y WebP; ajuste a la
  ventana, zoom con rueda y deslizador, tamaño real; anterior y siguiente en la
@@ -258,18 +258,18 @@ Description: Visualizador de fotos de R7DE
  copiar, abrir con otra app, propiedades y fondo de escritorio.
 
 Package: r7-regedit
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3904
+Installed-Size: 3905
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), r7de (>= 0.1.58)
 Priority: optional
 Section: admin
-Filename: pool/main/r/r7-regedit/r7-regedit_0.1.65-1_amd64.deb
-Size: 1316384
-SHA256: 4528a9db6f8105b2c6603ca64d58729d45682ffb999fcb3f586d7a84a2adaca5
-SHA1: 92336e2c38fe531115c511a23d01ad480ce8617c
-MD5sum: 55193959cafc3441c7618e74cb77c5cc
+Filename: pool/main/r/r7-regedit/r7-regedit_0.1.68-1_amd64.deb
+Size: 1317008
+SHA256: ff2806cbae1ce89474d74717cf05713fd8dce8fc15a7654c5cd2cee641c80b4e
+SHA1: 49485ee80091ffbc09f1a673e0fd43429a5c785c
+MD5sum: ba5902a73b197cf5d86e16ac5dadb922
 Description: Editor del Registro de R7DE
  Editor del Registro (r7-regedit) de R7DE, como regedit en Windows 7: árbol de
  claves de HKEY_CURRENT_USER y HKEY_LOCAL_MACHINE, valores de cadena, DWORD,
@@ -279,7 +279,7 @@ Description: Editor del Registro de R7DE
  HKEY_LOCAL_MACHINE piden permiso con Control de cuentas de usuario.
 
 Package: r7-snip
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 3759
@@ -289,30 +289,30 @@ Breaks: r7de-apps (<< 0.1.51)
 Replaces: r7de-apps (<< 0.1.51)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-snip/r7-snip_0.1.65-1_amd64.deb
-Size: 1278864
-SHA256: c98ca88b94aac7805dfb91a6bdd620fd8eeb10e40b36c60a4d214134b1da2a77
-SHA1: 2b2218b0a3f8628d9b3e28bfc189d86ace1c7d25
-MD5sum: efc591c0772810c0d5493de1c8bc91fe
+Filename: pool/main/r/r7-snip/r7-snip_0.1.68-1_amd64.deb
+Size: 1278056
+SHA256: d4cb6404c54b068b04a9ab3fced3694fcb9f312649bbb798ebf7f5d7df780063
+SHA1: 6c6a35fd3c58b32fac42436bd2beb25ccb022d20
+MD5sum: 3d26e94e0c60391cc8fa53afdac1d6e7
 Description: Recortes de R7DE: capturas de pantalla con marcado
  Recortes (r7-snip): recorte de forma libre, rectangular o de pantalla completa
  sobre la pantalla congelada; se copia al portapapeles y se marca con lápiz,
  resaltador y borrador; guardar como PNG. Impr Pant y Win+Mayús+S lo abren.
 
 Package: r7-software
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3854
+Installed-Size: 3855
 Depends: apt, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), r7-installer (>= 0.1.62), r7de (>= 0.1.62)
 Recommends: appstream
 Priority: optional
 Section: admin
-Filename: pool/main/r/r7-software/r7-software_0.1.65-1_amd64.deb
-Size: 1345416
-SHA256: 03db14981cdde3c77e1898610068f4d696d4664dc5d05f89638a355447c58ba6
-SHA1: 57f4dce7e687f45b7850889575163b728af1e450
-MD5sum: e739cc8cdc17ee789db5a9bee739c55e
+Filename: pool/main/r/r7-software/r7-software_0.1.68-1_amd64.deb
+Size: 1345156
+SHA256: de6c19b632a64cbbff40ae9f77613cbd6b44daefdfb98cac0245c7ea7b8ee29f
+SHA1: fd3e05aef0a0a7256ecafaee252cee351f40863f
+MD5sum: 5d1562f679972a3dfb29bf24ee16b2bf
 Description: Centro de software de R7DE
  Centro de software de R7DE: busque, instale, abra, actualice y desinstale
  programas de los repositorios de su sistema, con un catálogo de programas
@@ -320,20 +320,20 @@ Description: Centro de software de R7DE
  Educación, Electrónica, Programación, Juegos y Utilidades).
 
 Package: r7-taskmgr
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3844
+Installed-Size: 3847
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Breaks: r7de-apps (<< 0.1.51)
 Replaces: r7de-apps (<< 0.1.51)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7-taskmgr/r7-taskmgr_0.1.65-1_amd64.deb
-Size: 1337788
-SHA256: 0637890c42c0566c952cdd7cc052d4c3a4f8b1cea60fe95657ff195af16a695d
-SHA1: 3dd0a3dc55caa5e029e2b57d1da8ec3590e82e44
-MD5sum: 86936c7cf2c5e2082fdcd81b2f628f77
+Filename: pool/main/r/r7-taskmgr/r7-taskmgr_0.1.68-1_amd64.deb
+Size: 1338972
+SHA256: 2585ddcc26410e4b3889a354df7d05d912776d9dd8a0e7737576e2b580bba7f9
+SHA1: fba627021f2370239fb17df7561feeca2ed70f25
+MD5sum: e6f13c606fc3d8a5bf696bf9ea9c464b
 Description: Administrador de tareas de R7DE
  Administrador de tareas (r7-taskmgr): pestañas Aplicaciones, Procesos y
  Rendimiento; cambiar a una ventana o cerrarla; finalizar un proceso o su
@@ -341,18 +341,18 @@ Description: Administrador de tareas de R7DE
  de memoria. Se abre con Ctrl+Mayús+Esc.
 
 Package: r7-winrun
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 2695
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), wine
 Priority: optional
 Section: otherosfs
-Filename: pool/main/r/r7-winrun/r7-winrun_0.1.65-1_amd64.deb
-Size: 923004
-SHA256: 573e8923e475b3adb9d844216343a79bcd01e22c0fe979d5d9f90f98710673c3
-SHA1: 74a9e0f616dd3a8322f992e0971f1fdb321b4f80
-MD5sum: 42721827a1d60e02e237fb76a3ccf46a
+Filename: pool/main/r/r7-winrun/r7-winrun_0.1.68-1_amd64.deb
+Size: 923164
+SHA256: 185cf41e71a524b157248dffdcee04a66dd3c02706aba85c5474f786a999d1f6
+SHA1: 85110b349d271bf8762fb1df0ebac32520e3ae72
+MD5sum: 473e16257d34503d7b06dd0ee453609a
 Description: Abre programas de Windows (.exe, .msi) con Wine, cada uno en su prefijo
  Abre programas e instaladores de Windows (.exe, .msi) con doble clic en el
  Explorador de R7DE. Cada programa corre en su propio prefijo de Wine en
@@ -361,18 +361,18 @@ Description: Abre programas de Windows (.exe, .msi) con Wine, cada uno en su pre
  borra su prefijo.
 
 Package: r7actividades-applet
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 3942
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7actividades-applet/r7actividades-applet_0.1.65-1_amd64.deb
-Size: 1315056
-SHA256: 180b50c4b12eebc0a722ec4e5c72f6a0296b7a21bb81c2e0c81e385dcfc18f4f
-SHA1: 64247b3e4dd028009d4186c23af1e0b39dca55c4
-MD5sum: fc5cfdcca3027f1ba012590b3e11268e
+Filename: pool/main/r/r7actividades-applet/r7actividades-applet_0.1.68-1_amd64.deb
+Size: 1314284
+SHA256: dfc3f0fe5136f209ac59db1e8651a22abc09d3a9037a62e986f50729e8e81467
+SHA1: 01dda235e1adedf3ce08b927b77c01fd0bd4f8c9
+MD5sum: 3607d07c1d99c4c4427e0bbf2476dfba
 Description: Centro de actividades de R7DE: banderita en la bandeja y globo de mensajes como
  en Windows 7
  Centro de actividades de R7DE: banderita en la bandeja y globo con los mensajes
@@ -380,10 +380,10 @@ Description: Centro de actividades de R7DE: banderita en la bandeja y globo de m
  aparece un problema importante.
 
 Package: r7de
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 46247
+Installed-Size: 46268
 Depends: adwaita-icon-theme-legacy | adwaita-icon-theme (<< 47~), avahi-daemon, avahi-utils, dbus-user-session, fonts-noto-core, gvfs-backends, gvfs-fuse, labwc (>= 0.8), libc6 (>= 2.34), libc6 (>= 2.39), libnss-mdns, libxkbcommon0 (>= 0.5.0), r7actividades-applet (>= 0.1.64), r7energia-applet (>= 0.1.64), r7nm-applet (>= 0.1.64), r7vol-applet (>= 0.1.64), shared-mime-info, smbclient, systemd, tar, udisks2, x11-xserver-utils, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xdg-utils, xwayland
 Recommends: r7-cmd | x-terminal-emulator, pipewire-bin | pulseaudio-utils, hicolor-icon-theme, adwaita-icon-theme, pipewire-pulse | pulseaudio, upower, network-manager, swaylock, swayidle, lxpolkit | polkit-kde-agent-1 | mate-polkit | lxqt-policykit, gnome-keyring, libpam-gnome-keyring, libglib2.0-bin, dconf-gsettings-backend | gsettings-backend, qt6-gtk-platformtheme, qt5-gtk-platformtheme, at-spi2-core, power-profiles-daemon, wlopm, pci.ids, usb.ids, kmod, wl-clipboard, fdisk, e2fsprogs, dosfstools, exfatprogs, ntfs-3g, accountsservice, locales, systemd-timesyncd | time-daemon, wtype, wvkbd, cups, cups-client, cups-bsd, printer-driver-cups-pdf, qt-style-kvantum | qt6-style-kvantum | qt5-style-kvantum, playerctl, libarchive-tools
 Suggests: bluez, 7zip | p7zip-full, orca, ufw, timeshift | backintime-qt | deja-dup, r7de-apps, pavucontrol | pavucontrol-qt, network-manager-gnome, libnotify-bin, pcmanfm-qt, featherpad, lximage-qt, mpv, firefox-esr
@@ -392,11 +392,11 @@ Replaces: r7de-apps (<< 0.1.38)
 Provides: notification-daemon
 Priority: optional
 Section: x11
-Filename: pool/main/r/r7de/r7de_0.1.65-1_amd64.deb
-Size: 9544384
-SHA256: 232babf415c231ca3d3d64005cb4a3dc8685831e1c996049158f2b82fb434c56
-SHA1: b3c6c177f77d40ef7bd2dbf054b231431586a460
-MD5sum: 1a057a6f0a60705b5a88e9bd81ebfbfa
+Filename: pool/main/r/r7de/r7de_0.1.68-1_amd64.deb
+Size: 9545696
+SHA256: 183f8353e27dc56208874111301171f428dc0b132316837bf52f5420c8ea294b
+SHA1: 5232acb9842548a037644aea1603c9e2e4f3037b
+MD5sum: 88e60767b4fe8598bd651d7ed54dc259
 Description: Escritorio R7DE: entorno con comportamiento de Windows 7, sobre Wayland
  R7DE replica la disposición y el comportamiento del escritorio de Windows 7
  sobre Wayland, escrito en Rust y pensado para poca RAM. Abre cualquier
@@ -413,7 +413,7 @@ Description: Escritorio R7DE: entorno con comportamiento de Windows 7, sobre Way
  Propiedades, Opciones de carpeta).
 
 Package: r7de-apps
-Version: 0.1.65-2
+Version: 0.1.68-2
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 16
@@ -423,11 +423,11 @@ Suggests: r7de-office, r7-pdf
 Enhances: r7de
 Priority: optional
 Section: metapackages
-Filename: pool/main/r/r7de-apps/r7de-apps_0.1.65-2_amd64.deb
+Filename: pool/main/r/r7de-apps/r7de-apps_0.1.68-2_amd64.deb
 Size: 6772
-SHA256: a7ddb1c780aebf89404380a672a38f850be71fdbc1d6cd67c9f9de19e6efdb7d
-SHA1: 59a102d8ee1eb589b6c8f7fddcde32fccd0d1f3c
-MD5sum: 9d9d87f5c7fa4cc87a5cb4acb80a2d12
+SHA256: c782f6eaa5ebfcfcf446c75bc114f372c1efc4eaca72141a1a3689890982c6a9
+SHA1: c0407a80034a0c003839f5a086faa8bb7527cd91
+MD5sum: 41a07970aeb1c13d8d463602a72c438f
 Description: Aplicaciones propias de R7DE (metapaquete): Bloc de notas, Calculadora,
  Administrador de tareas, Visualizador de fotos, Recortes, Paint y Juegos
  Instala todas las aplicaciones propias del escritorio R7DE, escritas en Rust
@@ -456,19 +456,19 @@ Description: Clave GPG del repositorio apt de R7DE
  nueva de este paquete la reemplaza sin tocar nada a mano.
 
 Package: r7de-comp
-Version: 0.1.67-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 9504
+Installed-Size: 9528
 Depends: libc6 (>= 2.39), libegl1, libgbm1 (>= 21.3.0~rc1), libinput10 (>= 1.19.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), r7de (>= 0.1.50), xwayland
 Recommends: seatd | systemd, libgl1-mesa-dri, libegl-mesa0
 Priority: optional
 Section: x11
-Filename: pool/main/r/r7de-comp/r7de-comp_0.1.67-1_amd64.deb
-Size: 2649060
-SHA256: 53f90271db351a50ed3208f98b3eaabe4959070a7f80337b6ea5ed517d729554
-SHA1: 42f7a37bc62a3f2b30563442728e138882adc11e
-MD5sum: 9d5c516daed0129587dbfb6f9e093be1
+Filename: pool/main/r/r7de-comp/r7de-comp_0.1.68-1_amd64.deb
+Size: 2651004
+SHA256: 110fbe1664acca2a83590bd14b8e2ccf3dc22583095110870fdcba7a4941cf15
+SHA1: 8d0f00a0bb19c12ae4cc51f98ef73135dda9b6d5
+MD5sum: 16e668511d8415725119bafc0866e31f
 Description: Compositor propio de R7DE (experimental), sobre smithay con XWayland
  r7-comp es el compositor Wayland propio de R7DE, escrito en Rust sobre smithay,
  con XWayland para las aplicaciones X11. Lee la misma configuración que labwc
@@ -480,19 +480,19 @@ Description: Compositor propio de R7DE (experimental), sobre smithay con XWaylan
  inicio; la entrada «R7DE» sigue usando labwc.
 
 Package: r7de-full
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: all
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Depends: r7de (>= 0.1.65), r7de-apps (>= 0.1.65), r7-cmd (>= 0.1.65), pipewire-pulse | pulseaudio, upower, network-manager, swaylock, swayidle, lxpolkit | polkit-kde-agent-1 | mate-polkit | lxqt-policykit, gnome-keyring, libpam-gnome-keyring, hicolor-icon-theme, adwaita-icon-theme
+Depends: r7de (>= 0.1.68), r7de-apps (>= 0.1.68), r7-cmd (>= 0.1.68), pipewire-pulse | pulseaudio, upower, network-manager, swaylock, swayidle, lxpolkit | polkit-kde-agent-1 | mate-polkit | lxqt-policykit, gnome-keyring, libpam-gnome-keyring, hicolor-icon-theme, adwaita-icon-theme
 Recommends: r7de-archive-keyring, libnotify-bin, qt6-gtk-platformtheme, qt5-gtk-platformtheme, at-spi2-core
 Suggests: lximage-qt
 Priority: optional
 Section: metapackages
-Filename: pool/main/r/r7de-full/r7de-full_0.1.65-1_all.deb
-Size: 2084
-SHA256: 7dcc4f23e87d9992c8f0627e438568656fd2a272b621eb1634469f58ba54e122
-SHA1: 0c651cded38598582c96215944da16c4768987b2
-MD5sum: efa4534b06b5b772e176d15000a108b7
+Filename: pool/main/r/r7de-full/r7de-full_0.1.68-1_all.deb
+Size: 2088
+SHA256: 8cecf8f2cbef1fc91c3cde68f6b8a2a8ff95838d9b505176739c0256bf8658c5
+SHA1: f5d8b167d5a2c54e8466ef9160f466e9ebaf684d
+MD5sum: c72d54d6f78796a69b3f4606bc029775
 Description: Escritorio R7DE completo: sesión, apps propias y programas recomendados
  Instala el escritorio R7DE con sus aplicaciones propias y los programas que
  completan la experiencia: volumen, redes, bloqueo de pantalla, llavero,
@@ -500,18 +500,18 @@ Description: Escritorio R7DE completo: sesión, apps propias y programas recomen
  el Visualizador de fotos propio no abre.
 
 Package: r7de-greeter
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3703
+Installed-Size: 3711
 Depends: greetd, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), r7de-comp (>= 0.1.50)
 Priority: optional
 Section: x11
-Filename: pool/main/r/r7de-greeter/r7de-greeter_0.1.65-1_amd64.deb
-Size: 1303288
-SHA256: ffc82bb0e931cd3d596f8a3298dbfbc369ca7a5bf5d3d7d4cc3e63e35b0ce9e7
-SHA1: 18755a6635b6c1c2a52a24896fce2411a0ae2257
-MD5sum: d7cba8a5ed789a3e75843f2f31dc2a24
+Filename: pool/main/r/r7de-greeter/r7de-greeter_0.1.68-1_amd64.deb
+Size: 1304500
+SHA256: 9d5a55ea29238e6e95c459be5bd509693152db8ee4bc97f76a7936102a7e3712
+SHA1: 302544df6acbfdebaba6ba592a7eefea7aae7f8a
+MD5sum: a6ffe9419681f2ffff9465602f044a0b
 Description: Pantalla de inicio de sesión de R7DE para greetd
  r7-greeter es la pantalla de inicio de sesión de R7DE: muestra los usuarios
  sobre el fondo del escritorio, pide la contraseña, deja elegir la sesión y
@@ -522,18 +522,18 @@ Description: Pantalla de inicio de sesión de R7DE para greetd
  puede deshacer con --restaurar.
 
 Package: r7energia-applet
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3940
+Installed-Size: 3941
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), upower
 Priority: optional
 Section: utils
-Filename: pool/main/r/r7energia-applet/r7energia-applet_0.1.65-1_amd64.deb
-Size: 1310708
-SHA256: 08ebeeb90a95d4f92184155f298028a33b336b69610d121a286bd1d113057fa5
-SHA1: 417d1c1da4689edad40b8ac258cb102c9f2c59bf
-MD5sum: fa9130b3268f0f3bf4dae52252a1d04d
+Filename: pool/main/r/r7energia-applet/r7energia-applet_0.1.68-1_amd64.deb
+Size: 1311492
+SHA256: 184bd6c17620f9978eaff2cc6413e31cc63cd067aa8b080413a885c08f616e51
+SHA1: 4ea830be61ede56d00d1e086bd0d94812df34ba9
+MD5sum: 74e2ed20c5a0b80f127fc1f440767310
 Description: Energía de R7DE: icono de batería en la bandeja y globo de batería como en
  Windows 7
  Energía de R7DE: icono de batería en la bandeja y el globo de batería de
@@ -541,18 +541,18 @@ Description: Energía de R7DE: icono de batería en la bandeja y globo de bater�
  energía y al Centro de movilidad). Habla con UPower y logind por D-Bus.
 
 Package: r7nm-applet
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4035
+Installed-Size: 4036
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), network-manager
 Priority: optional
 Section: net
-Filename: pool/main/r/r7nm-applet/r7nm-applet_0.1.65-1_amd64.deb
-Size: 1343900
-SHA256: 05982e27973451eda7278fb19ea9f5d60bac2cb407312630f9a9f6c8fd325ff8
-SHA1: 60e920d82b1e473ea4a0ad8d03fe9752d7f518f6
-MD5sum: d8c10e4fad2668d4ca60b19691b1957c
+Filename: pool/main/r/r7nm-applet/r7nm-applet_0.1.68-1_amd64.deb
+Size: 1344300
+SHA256: 895e02711dd5065b70d81b92929c84793ddaca12f27d1f45cf0e428f7e413476
+SHA1: bcb01196075753d258d5cd555e529deed6e33c89
+MD5sum: 33d29da98c4e29682645ee8aebed2950
 Description: Red de R7DE: icono de la bandeja y globo de redes como en Windows 7 (reemplaza
  a nm-applet)
  Red de R7DE: icono de red en la bandeja y globo de redes como en Windows 7
@@ -561,18 +561,18 @@ Description: Red de R7DE: icono de la bandeja y globo de redes como en Windows 7
  a nm-applet.
 
 Package: r7vol-applet
-Version: 0.1.65-1
+Version: 0.1.68-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 3849
+Installed-Size: 3850
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), pipewire-pulse | pulseaudio
 Priority: optional
 Section: sound
-Filename: pool/main/r/r7vol-applet/r7vol-applet_0.1.65-1_amd64.deb
-Size: 1281416
-SHA256: 6f5fda42f12304f5251f31d8f4f282be75dd03dc0d0bdc1e7924b39085daddce
-SHA1: da0cfd3d6c8b8fce24a6879f530e0558dce1aa1c
-MD5sum: 285d694b3f23425f6c3aad9ed706c382
+Filename: pool/main/r/r7vol-applet/r7vol-applet_0.1.68-1_amd64.deb
+Size: 1282236
+SHA256: 261890f79d50960f80be524863599df105159e8515003102d42a0a815498ab23
+SHA1: 85aeb79349e4b9a2b2012ac7fbd000b395fa1277
+MD5sum: 9b4fa8294ebc64945432c633c9b27f82
 Description: Volumen de R7DE: icono de altavoces en la bandeja y control de volumen como en
  Windows 7
  Volumen de R7DE: icono de altavoces en la bandeja y el control de volumen de
