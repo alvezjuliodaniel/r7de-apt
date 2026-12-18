@@ -54,16 +54,28 @@ Versiones: `0.1.N`, donde N es la etapa del plan que trae los cambios.
 
 ## Actualizar el repositorio
 
-Desde el código de r7de, con la clave privada en el llavero:
+Se arma desde el código de r7de con reprepro y se publica con commit y push
+a `main` (GitHub Pages sirve la raíz). Pasos completos en
+`docs/desarrollo.md` (secciones 7 y 8) y piezas en `docs/repositorio.md`,
+los dos en r7de. En corto, con la clave privada en `GNUPGHOME` y su huella
+en `FIRMA`:
 
 ```sh
-NATIVE=1 scripts/build-deb.sh
-KEYVERSION=14 CLAVE=r7de-archive-keyring.asc URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
-REPO=/tmp/repo FIRMA=0BB7776F518DFE85B1DCE062100F982D492C82E0 scripts/repo-publicar.sh <los .deb>
+cd r7de
+rm -rf target/debian && NATIVE=1 scripts/build-deb.sh
+KEYVERSION=15 CLAVE=$GNUPGHOME/r7de-archive-keyring.asc \
+    URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
+rm -rf /tmp/repo-r7de && REPO=/tmp/repo-r7de scripts/repo-publicar.sh target/debian/*.deb
+cd ../r7de-apt
+rm -rf dists pool && cp -a /tmp/repo-r7de/dists /tmp/repo-r7de/pool ./
+rm -rf dists/stable && cp -r dists/trixie dists/stable   # Pages no sigue enlaces
+cp /tmp/repo-r7de/r7de-archive-keyring.asc /tmp/repo-r7de/r7de-archive-keyring.deb ./
+git add -A && git commit -m "R7DE 0.1.N" && git push
 ```
 
-Después copiar `dists/`, `pool/` y `r7de-archive-keyring.*` de `/tmp/repo` a
-este repositorio (sin `conf/` ni `db/`), reemplazar el enlace
-`dists/stable` por una copia de `dists/trixie` y hacer commit.
+Sin `conf/` ni `db/` de reprepro. La parte privada de la clave actual
+(`0BB7…82E0`) no está guardada: la próxima publicación va con una clave
+nueva (`scripts/repo-clave.sh` de r7de) y `KEYVERSION=15`; después hay que
+poner acá la huella nueva y las máquinas reinstalan el keyring.
 
 Licencia del software: MIT (ver r7de).
