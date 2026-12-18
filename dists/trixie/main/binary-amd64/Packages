@@ -456,19 +456,19 @@ Description: Clave GPG del repositorio apt de R7DE
  nueva de este paquete la reemplaza sin tocar nada a mano.
 
 Package: r7de-comp
-Version: 0.1.66-1
+Version: 0.1.67-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 9505
+Installed-Size: 9504
 Depends: libc6 (>= 2.39), libegl1, libgbm1 (>= 21.3.0~rc1), libinput10 (>= 1.19.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), r7de (>= 0.1.50), xwayland
 Recommends: seatd | systemd, libgl1-mesa-dri, libegl-mesa0
 Priority: optional
 Section: x11
-Filename: pool/main/r/r7de-comp/r7de-comp_0.1.66-1_amd64.deb
-Size: 2650324
-SHA256: ff0e46d8886d71d98be800f059eb9919c4ac91cdf8b0fee28aee3f7c3ed9bebb
-SHA1: 1684bfed528fbf162c64e5457a8424fcfa158dd8
-MD5sum: f37df3d6f5efb3d5bbdeb7a4ec9d4488
+Filename: pool/main/r/r7de-comp/r7de-comp_0.1.67-1_amd64.deb
+Size: 2649060
+SHA256: 53f90271db351a50ed3208f98b3eaabe4959070a7f80337b6ea5ed517d729554
+SHA1: 42f7a37bc62a3f2b30563442728e138882adc11e
+MD5sum: 9d5c516daed0129587dbfb6f9e093be1
 Description: Compositor propio de R7DE (experimental), sobre smithay con XWayland
  r7-comp es el compositor Wayland propio de R7DE, escrito en Rust sobre smithay,
  con XWayland para las aplicaciones X11. Lee la misma configuración que labwc
