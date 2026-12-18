@@ -22,8 +22,7 @@ que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 
 R7DE Office (`r7de-office`) y el visor de PDF `r7-pdf` ya no están acá:
 tienen su propio repositorio apt, r7de-office-apt. `r7de-apps` sólo los
-sugiere; sin r7-pdf, los PDF se abren con Evince, Okular o qpdfview si están
-instalados.
+sugiere; desde 0.1.65 los PDF se abren con `r7-lector`.
 
 ## Instalar
 
