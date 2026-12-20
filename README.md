@@ -16,7 +16,8 @@ que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 | `r7-software` | Centro de software para instalar programas (lo instala r7de-apps) |
 | `r7nm-applet`, `r7vol-applet`, `r7energia-applet`, `r7actividades-applet` | íconos de red, volumen, energía y Centro de actividades de la bandeja (los instala r7de) |
 | `r7-bt`, `r7-lector` | Bluetooth y lector de PDF propio (los instala r7de-apps) |
-| `r7de-comp` | compositor propio r7-comp (sesión experimental) |
+| `r7-notas`, `r7-charmap`, `r7-osk` | Notas rápidas, Mapa de caracteres y Teclado en pantalla (los instala r7de-apps) |
+| `r7de-comp` | compositor propio r7-comp (predeterminado de la sesión «R7DE»; «R7DE (labwc)» queda como alternativa) |
 | `r7de-greeter` | pantalla de inicio de sesión sobre greetd |
 | `r7de-archive-keyring` | clave de este repositorio y el origen de apt |
 
@@ -40,14 +41,14 @@ sudo apt install r7de-full
 ## Clave de firma
 
 ```
-0FC9 C7A2 27F2 ED3D 2039  6E35 C4AA 5711 A67A 3AF7
-R7DE Repositorio, ed25519, solo firma, vence 2029-12-17
+4ABB 6B34 A6D3 4F41 F3F2  CCD0 DD4C 6554 4985 18D0
+R7DE Repositorio, ed25519, solo firma, vence 2029-12-19
 ```
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
-Desde el 2026-12-18 (R7DE 0.1.65) el repositorio se firma con esta
-clave nueva (r7de-archive-keyring versión 15). Si tenías instalada una versión anterior del paquete de la clave,
+Desde el 2026-12-20 (R7DE 0.1.71) el repositorio se firma con esta
+clave nueva (r7de-archive-keyring versión 16). Si tenías instalada una versión anterior del paquete de la clave,
 `apt update` va a rechazar el repositorio: vuelva a instalarlo bajando el .deb
 como en «Instalar».
 
