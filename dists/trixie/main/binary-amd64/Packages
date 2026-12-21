@@ -535,17 +535,17 @@ Description: Claves GPG del repositorio apt de R7DE
  la confianza sin intervención manual.
 
 Package: r7de-comp
-Version: 0.1.74-1
+Version: 0.1.74-2
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 10229
+Installed-Size: 10216
 Depends: libc6 (>= 2.39), libegl1, libgbm1 (>= 21.3.0~rc1), libinput10 (>= 1.19.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), r7de (>= 0.1.73), r7de-greeter (>= 0.1.73), xwayland
 Recommends: seatd | systemd, libgl1-mesa-dri, libegl-mesa0
-Filename: pool/main/r/r7de-comp/r7de-comp_0.1.74-1_amd64.deb
-Size: 2815344
-MD5sum: c240a62d35d20843d6a39c462a8252b7
-SHA1: 01fcb268e53aaf7848d83e7848b8efb1bcfe0ce0
-SHA256: b05d5c26bc9e28612801c90cd632a68486f5be7fe233b958db9072406a5bd309
+Filename: pool/main/r/r7de-comp/r7de-comp_0.1.74-2_amd64.deb
+Size: 2813812
+MD5sum: 84c6b34db755e0c0390e521670256d88
+SHA1: d7be905cc765ded75d692d0e2e655d539d5ff125
+SHA256: c45a7394df18d1253198e7e78ccf859a9b79316882f53aba829d1e180b39496c
 Section: x11
 Priority: optional
 Description: Compositor propio de R7DE, sobre smithay con XWayland
