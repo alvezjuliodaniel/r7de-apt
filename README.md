@@ -8,7 +8,7 @@ que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 |---|---|
 | `r7de-full` | todo: escritorio, aplicaciones y recomendados |
 | `r7de` | escritorio (barra, menú Inicio, escritorio, panel de control) |
-| `r7de-apps` | Bloc de notas, Calculadora, Paint, Recortes, Editor del Registro, Instalador, Programas y características y otras |
+| `r7de-apps` | Bloc de notas, WordPad, Calculadora, Paint, Recortes, Editor del Registro, Instalador, Programas y características y otras |
 | `r7-cmd` | Símbolo del sistema (terminal de R7DE, reemplaza a foot) |
 | `r7-mediaplayer` | Reproductor multimedia con Biblioteca y En reproducción (lo instala r7de-apps) |
 | `r7-winrun` | abre programas de Windows (.exe, .msi) con Wine, uno por prefijo (r7de-apps lo recomienda) |
@@ -17,6 +17,7 @@ que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 | `r7nm-applet`, `r7vol-applet`, `r7energia-applet`, `r7actividades-applet` | íconos de red, volumen, energía y Centro de actividades de la bandeja (los instala r7de) |
 | `r7-bt`, `r7-lector` | Bluetooth y lector de PDF propio (los instala r7de-apps) |
 | `r7-notas`, `r7-charmap`, `r7-osk` | Notas rápidas, Mapa de caracteres y Teclado en pantalla (los instala r7de-apps) |
+| `r7-wordpad` | WordPad: procesador de textos con cinta, RTF/DOCX/ODT (lo instala r7de-apps) |
 | `r7de-comp` | compositor propio r7-comp (predeterminado de la sesión «R7DE»; «R7DE (labwc)» queda como alternativa) |
 | `r7de-greeter` | pantalla de inicio de sesión sobre greetd |
 | `r7de-archive-keyring` | clave de este repositorio y el origen de apt |
@@ -41,14 +42,14 @@ sudo apt install r7de-full
 ## Clave de firma
 
 ```
-4ABB 6B34 A6D3 4F41 F3F2  CCD0 DD4C 6554 4985 18D0
-R7DE Repositorio, ed25519, solo firma, vence 2029-12-19
+B03C CD6D 19F0 5EBD D481  BA6C 9434 3E3A 180F 7F1E
+R7DE Repositorio, ed25519, solo firma, vence 2029-12-20
 ```
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
-Desde el 2026-12-20 (R7DE 0.1.71) el repositorio se firma con esta
-clave nueva (r7de-archive-keyring versión 16). Si tenías instalada una versión anterior del paquete de la clave,
+Desde el 2026-12-21 (R7DE 0.1.74 con WordPad) el repositorio se firma con esta
+clave nueva (r7de-archive-keyring versión 17). Si tenías instalada una versión anterior del paquete de la clave,
 `apt update` va a rechazar el repositorio: vuelva a instalarlo bajando el .deb
 como en «Instalar».
 
@@ -65,7 +66,7 @@ en `FIRMA`:
 ```sh
 cd r7de
 rm -rf target/debian && NATIVE=1 scripts/build-deb.sh
-KEYVERSION=16 CLAVE=$GNUPGHOME/r7de-archive-keyring.asc \
+KEYVERSION=17 CLAVE=$GNUPGHOME/r7de-archive-keyring.asc \
     URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
 rm -rf /tmp/repo-r7de && REPO=/tmp/repo-r7de scripts/repo-publicar.sh target/debian/*.deb
 cd ../r7de-apt
@@ -76,8 +77,8 @@ git add -A && git commit -m "R7DE 0.1.N" && git push
 ```
 
 Sin `conf/` ni `db/` de reprepro. La parte privada de la clave actual
-(`0FC9…3AF7`, keyring 15) no está guardada: la próxima publicación va con una
-clave nueva (`scripts/repo-clave.sh` de r7de) y `KEYVERSION=16`; después hay
+(`B03C…7F1E`, keyring 17) no está guardada: la próxima publicación va con una
+clave nueva (`scripts/repo-clave.sh` de r7de) y `KEYVERSION=18`; después hay
 que poner acá la huella nueva y las máquinas reinstalan el keyring.
 
 Licencia del software: MIT (ver r7de).
