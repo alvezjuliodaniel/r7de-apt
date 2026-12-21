@@ -42,9 +42,13 @@ sudo apt install r7de-full
 ## Clave de firma
 
 ```
-EE0D 6288 8091 8850 6F8C  8D78 4AC7 FFCF 693F 1441
-R7DE Repositorio, ed25519, solo firma, vence 2029-12-20
+3F98 0D18 3824 87D5 4C14  2D3A 450A 32F6 4B75 68FC
+R7DE Repositorio, ed25519, vence 2029-12-20 (keyring 19, clave fija de Julio)
 ```
+
+Hasta la primera publicación con `scripts/publicar-entrante.sh` los índices
+siguen firmados con la anterior (`EE0D…1441`, keyring 18). Al pasar a la 19
+cada máquina reinstala el keyring una vez; después la clave no cambia.
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
@@ -88,9 +92,8 @@ cp /tmp/repo-r7de/r7de-archive-keyring.asc /tmp/repo-r7de/r7de-archive-keyring.d
 git add -A && git commit -m "R7DE 0.1.N" && git push
 ```
 
-Sin `conf/` ni `db/` de reprepro. La parte privada de la clave actual
-(`EE0D…1441`, keyring 18) no está guardada: la próxima publicación va con una
-clave nueva (`scripts/repo-clave.sh` de r7de) y `KEYVERSION=19`; después hay
-que poner acá la huella nueva y las máquinas reinstalan el keyring.
+Sin `conf/` ni `db/` de reprepro. La privada de `3F98…68FC` vive solo en la
+máquina de Julio (`~/.r7de-gnupg`, con respaldo); la de `EE0D…1441` no está
+guardada.
 
 Licencia del software: MIT (ver r7de).
