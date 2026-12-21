@@ -57,6 +57,18 @@ Versiones: `0.1.N`, donde N es la etapa del plan que trae los cambios.
 
 ## Actualizar el repositorio
 
+Desde ahora la clave privada vive solo en la máquina de Julio. Los paquetes
+nuevos llegan a `entrante/` (apt no la mira) y se publican con:
+
+```sh
+export GNUPGHOME=~/.r7de-gnupg
+scripts/publicar-entrante.sh
+```
+
+Eso los pasa a `pool/`, regenera y firma los índices y hace push.
+
+### Flujo anterior
+
 Se arma desde el código de r7de con reprepro y se publica con commit y push
 a `main` (GitHub Pages sirve la raíz). Pasos completos en
 `docs/desarrollo.md` (secciones 7 y 8) y piezas en `docs/repositorio.md`,
