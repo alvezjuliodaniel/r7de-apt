@@ -414,20 +414,20 @@ Description: Abre programas de Windows (.exe, .msi) con Wine, cada uno en su pre
  borra su prefijo.
 
 Package: r7-wordpad
-Version: 0.1.74-1
+Version: 0.1.74-2
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5896
+Installed-Size: 5814
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, fonts-crosextra-carlito, fonts-liberation2, cups-client
 Suggests: r7-paint, xdg-utils
 Priority: optional
 Section: editors
-Filename: pool/main/r/r7-wordpad/r7-wordpad_0.1.74-1_amd64.deb
-Size: 2006228
-SHA256: d4af74f7c79a742bfebf14e14c5520d6f394e7e22bf3b4a614a381aed0a4c7c7
-SHA1: 9ae1ecd8ec4799cbf3e9d87702bdf072479884b0
-MD5sum: 4307a6712d30028387b4ae21d7c4d148
+Filename: pool/main/r/r7-wordpad/r7-wordpad_0.1.74-2_amd64.deb
+Size: 1990240
+SHA256: d6bf9707aed4026890aa89ed9e0d38780c8b2d0e26dc3a5da6bd3aa187baacf5
+SHA1: 6a5ec53c0f464ed3885a947f4d2307588ac6c1dd
+MD5sum: 457d12eea6f4e0ba7c5c97ab3dfa0b5f
 Description: WordPad de R7DE, como wordpad.exe de Windows 7
  WordPad (r7-wordpad): procesador de textos con cinta (menú de WordPad, Inicio
  y Ver), regla con sangrías y tabulaciones, fuentes, negrita, cursiva,
