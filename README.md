@@ -42,14 +42,14 @@ sudo apt install r7de-full
 ## Clave de firma
 
 ```
-B03C CD6D 19F0 5EBD D481  BA6C 9434 3E3A 180F 7F1E
+EE0D 6288 8091 8850 6F8C  8D78 4AC7 FFCF 693F 1441
 R7DE Repositorio, ed25519, solo firma, vence 2029-12-20
 ```
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
-Desde el 2026-12-21 (R7DE 0.1.74 con WordPad) el repositorio se firma con esta
-clave nueva (r7de-archive-keyring versión 17). Si tenías instalada una versión anterior del paquete de la clave,
+Desde el 2026-12-21 (r7-lector 0.1.74-3 con PDFium) el repositorio se firma con esta
+clave nueva (r7de-archive-keyring versión 18). Si tenías instalada una versión anterior del paquete de la clave,
 `apt update` va a rechazar el repositorio: vuelva a instalarlo bajando el .deb
 como en «Instalar».
 
@@ -66,7 +66,7 @@ en `FIRMA`:
 ```sh
 cd r7de
 rm -rf target/debian && NATIVE=1 scripts/build-deb.sh
-KEYVERSION=17 CLAVE=$GNUPGHOME/r7de-archive-keyring.asc \
+KEYVERSION=18 CLAVE=$GNUPGHOME/r7de-archive-keyring.asc \
     URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
 rm -rf /tmp/repo-r7de && REPO=/tmp/repo-r7de scripts/repo-publicar.sh target/debian/*.deb
 cd ../r7de-apt
@@ -77,8 +77,8 @@ git add -A && git commit -m "R7DE 0.1.N" && git push
 ```
 
 Sin `conf/` ni `db/` de reprepro. La parte privada de la clave actual
-(`B03C…7F1E`, keyring 17) no está guardada: la próxima publicación va con una
-clave nueva (`scripts/repo-clave.sh` de r7de) y `KEYVERSION=18`; después hay
+(`EE0D…1441`, keyring 18) no está guardada: la próxima publicación va con una
+clave nueva (`scripts/repo-clave.sh` de r7de) y `KEYVERSION=19`; después hay
 que poner acá la huella nueva y las máquinas reinstalan el keyring.
 
 Licencia del software: MIT (ver r7de).
