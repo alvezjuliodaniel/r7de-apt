@@ -46,9 +46,8 @@ sudo apt install r7de-full
 R7DE Repositorio, ed25519, vence 2029-12-20 (keyring 19, clave fija de Julio)
 ```
 
-Hasta la primera publicación con `scripts/publicar-entrante.sh` los índices
-siguen firmados con la anterior (`EE0D…1441`, keyring 18). Al pasar a la 19
-cada máquina reinstala el keyring una vez; después la clave no cambia.
+Desde 0.1.77 los índices se firman con esta clave (keyring 19); la última
+publicación es 0.1.83. La clave ya no cambia.
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
@@ -69,28 +68,24 @@ export GNUPGHOME=~/.r7de-gnupg
 scripts/publicar-entrante.sh
 ```
 
-Eso los pasa a `pool/`, regenera y firma los índices y hace push.
+Eso los pasa a `pool/`, regenera y firma los índices y hace push
+(pregunta antes). `SIN_PUSH=1` arma y firma sin subir. Los .deb los deja en
+`entrante/` `scripts/subir-entrante.sh` de r7de, después de
+`NATIVE=1 scripts/build-deb.sh`. La guía completa, con el estado y los
+pendientes, es `docs/desarrollo.md` de r7de (secciones 5, 7 y 8).
 
-### Flujo anterior
+## Ramas
 
-Se arma desde el código de r7de con reprepro y se publica con commit y push
-a `main` (GitHub Pages sirve la raíz). Pasos completos en
-`docs/desarrollo.md` (secciones 7 y 8) y piezas en `docs/repositorio.md`,
-los dos en r7de. En corto, con la clave privada en `GNUPGHOME` y su huella
-en `FIRMA`:
+| Rama | Qué cambia en `publicar-entrante.sh` |
+|---|---|
+| `main` | suite `trixie` (alias `stable`), amd64: es lo que sirve Pages |
+| `forky` | suma la suite `forky` en el mismo `pool/` (paquetes `N+forky-1`) y `r7de-archive-keyring-forky.deb` |
+| `arm64` | suma `binary-arm64` a la suite `trixie` |
 
-```sh
-cd r7de
-rm -rf target/debian && NATIVE=1 scripts/build-deb.sh
-KEYVERSION=18 CLAVE=$GNUPGHOME/r7de-archive-keyring.asc \
-    URL=https://alvezjuliodaniel.github.io/r7de-apt scripts/build-meta.sh
-rm -rf /tmp/repo-r7de && REPO=/tmp/repo-r7de scripts/repo-publicar.sh target/debian/*.deb
-cd ../r7de-apt
-rm -rf dists pool && cp -a /tmp/repo-r7de/dists /tmp/repo-r7de/pool ./
-rm -rf dists/stable && cp -r dists/trixie dists/stable   # Pages no sigue enlaces
-cp /tmp/repo-r7de/r7de-archive-keyring.asc /tmp/repo-r7de/r7de-archive-keyring.deb ./
-git add -A && git commit -m "R7DE 0.1.N" && git push
-```
+Pages sirve `main`: las ramas solo tienen el script y el README. Para
+publicar forky o arm64, primero se lleva el script a `main` (merge de la
+rama). Con el `pool/` de hoy, el script de cualquiera de las ramas deja
+`dists/trixie` igual que ahora.
 
 Sin `conf/` ni `db/` de reprepro. La privada de `3F98…68FC` vive solo en la
 máquina de Julio (`~/.r7de-gnupg`, con respaldo); la de `EE0D…1441` no está
