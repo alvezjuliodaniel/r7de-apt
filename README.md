@@ -39,6 +39,24 @@ sudo apt install r7de-full
 `/usr/share/keyrings/r7de-archive-keyring.gpg` y el origen en
 `/etc/apt/sources.list.d/r7de.sources` (suite `trixie`, alias `stable`).
 
+## Debian 14 (forky) — rama forky
+
+En esta rama el repositorio publica también la suite `forky`, en el mismo
+`pool/`. Los paquetes de forky salen de la rama `forky` de r7de y llevan
+`+forky` en la versión (`0.1.84+forky-1`), así que no chocan con los de
+trixie y, al pasar un equipo de trixie a forky, apt los toma como más
+nuevos. `scripts/publicar-entrante.sh` reparte cada .deb de `entrante/` por
+su versión y arma `dists/trixie` (con su alias `stable`) y `dists/forky`.
+
+En forky, el keyring es `r7de-archive-keyring-forky.deb` (versión `N+forky`,
+con `Suites: forky`):
+
+```sh
+curl -fsSLO https://alvezjuliodaniel.github.io/r7de-apt/r7de-archive-keyring-forky.deb
+sudo apt install ./r7de-archive-keyring-forky.deb
+sudo apt update && sudo apt install r7de-full
+```
+
 ## Clave de firma
 
 ```
