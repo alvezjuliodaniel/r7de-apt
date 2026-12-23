@@ -81,6 +81,7 @@ pendientes, es `docs/desarrollo.md` de r7de (secciones 5, 7 y 8).
 | `main` | suite `trixie` (alias `stable`), amd64: es lo que sirve Pages |
 | `forky` | suma la suite `forky` en el mismo `pool/` (paquetes `N+forky-1`) y `r7de-archive-keyring-forky.deb` |
 | `arm64` | suma `binary-arm64` a la suite `trixie` |
+| `ubuntu-26.04` | suma la suite `resolute` (Ubuntu 26.04 LTS) en el mismo `pool/` (paquetes `N+ubuntu26.04-1`) |
 
 Pages sirve `main`: las ramas solo tienen el script y el README. Para
 publicar forky o arm64, primero se lleva el script a `main` (merge de la
