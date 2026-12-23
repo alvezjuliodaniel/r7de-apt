@@ -98,7 +98,7 @@ pendientes, es `docs/desarrollo.md` de r7de (secciones 5, 7 y 8).
 | `ubuntu-26.04` | suma la suite `resolute` (Ubuntu 26.04 LTS) en el mismo `pool/` (paquetes `N+ubuntu26.04-1`) y `r7de-archive-keyring-ubuntu26.04.deb` |
 
 Pages sirve `main`: las ramas solo tienen el script y el README. Para
-publicar forky o arm64, primero se lleva el script a `main` (merge de la
+publicar forky, arm64 o ubuntu-26.04, primero se lleva el script a `main` (merge de la
 rama). Con el `pool/` de hoy, el script de cualquiera de las ramas deja
 `dists/trixie` igual que ahora.
 
