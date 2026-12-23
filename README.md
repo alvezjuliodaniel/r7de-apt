@@ -39,6 +39,16 @@ sudo apt install r7de-full
 `/usr/share/keyrings/r7de-archive-keyring.gpg` y el origen en
 `/etc/apt/sources.list.d/r7de.sources` (suite `trixie`, alias `stable`).
 
+## arm64 — rama arm64
+
+En esta rama la suite `trixie` publica también `binary-arm64` (Raspberry
+Pi 4/5 y otras placas). Los .deb `_arm64` salen de la rama `arm64` de r7de
+(armados en arm64 con trixie) y van al mismo `pool/`; los `_all` sirven a
+las dos arquitecturas. `scripts/publicar-entrante.sh` arma un índice por
+arquitectura. En arm64 no hay `r7-winrun` (Wine de arm64 no corre .exe de
+x86). El keyring de la rama arm64 de r7de ya lista `Architectures: amd64
+arm64`; en una Pi se instala igual que en amd64 (ver «Instalar»).
+
 ## Clave de firma
 
 ```
