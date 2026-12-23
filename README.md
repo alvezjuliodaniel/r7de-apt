@@ -39,6 +39,20 @@ sudo apt install r7de-full
 `/usr/share/keyrings/r7de-archive-keyring.gpg` y el origen en
 `/etc/apt/sources.list.d/r7de.sources` (suite `trixie`, alias `stable`).
 
+## Ubuntu 26.04 LTS — rama ubuntu-26.04
+
+En esta rama el repositorio publica también la suite `resolute`. Los
+paquetes salen de la rama `ubuntu-26.04` de r7de (armados en
+`ubuntu:26.04`) y llevan `+ubuntu26.04` en la versión. En Ubuntu hace falta
+el componente `universe` (labwc, greetd, swayidle y otros):
+
+```sh
+sudo add-apt-repository universe
+curl -fsSLO https://alvezjuliodaniel.github.io/r7de-apt/r7de-archive-keyring-ubuntu26.04.deb
+sudo apt install ./r7de-archive-keyring-ubuntu26.04.deb
+sudo apt update && sudo apt install r7de-full
+```
+
 ## Clave de firma
 
 ```
@@ -81,6 +95,7 @@ pendientes, es `docs/desarrollo.md` de r7de (secciones 5, 7 y 8).
 | `main` | suite `trixie` (alias `stable`), amd64: es lo que sirve Pages |
 | `forky` | suma la suite `forky` en el mismo `pool/` (paquetes `N+forky-1`) y `r7de-archive-keyring-forky.deb` |
 | `arm64` | suma `binary-arm64` a la suite `trixie` |
+| `ubuntu-26.04` | suma la suite `resolute` (Ubuntu 26.04 LTS) en el mismo `pool/` (paquetes `N+ubuntu26.04-1`) y `r7de-archive-keyring-ubuntu26.04.deb` |
 
 Pages sirve `main`: las ramas solo tienen el script y el README. Para
 publicar forky o arm64, primero se lleva el script a `main` (merge de la
