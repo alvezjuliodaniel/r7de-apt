@@ -26,7 +26,7 @@ suite_de_version() {
 }
 
 # Suites y arquitecturas que se publican.
-SUITES=${SUITES:-"trixie resolute"}
+SUITES=${SUITES:-"trixie resolute forky"}
 ARQS=${ARQS:-"amd64"}
 
 [ "${SIN_PUSH:-0}" = 1 ] || git pull --ff-only

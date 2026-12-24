@@ -1,8 +1,8 @@
 # Repositorio apt de R7DE
 
 Paquetes .deb de [R7DE](https://github.com/alvezjuliodaniel/r7de) para
-Debian 13 (trixie) y Ubuntu 26.04 LTS (resolute), amd64, cada uno en su
-suite. Este repositorio guarda solo el árbol
+Debian 13 (trixie), Debian 14 (forky, en desarrollo) y Ubuntu 26.04 LTS
+(resolute), amd64, cada uno en su suite. Este repositorio guarda solo el árbol
 que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 
 | Paquete | Qué instala |
@@ -42,6 +42,19 @@ sudo apt install r7de-full
 `/usr/share/keyrings/r7de-archive-keyring.gpg` y el origen en
 `/etc/apt/sources.list.d/r7de.sources` (suite `trixie`, alias `stable`).
 
+## Instalar en Debian 14 (forky)
+
+Forky usa la suite `forky`, separada de `trixie`. Los paquetes salen de la
+rama `forky` de r7de (armados en Debian forky, edición Tierra Roja) y llevan
+`+forky` en la versión: al pasar un equipo de trixie a forky, apt los toma
+como más nuevos.
+
+```sh
+curl -fsSLO https://alvezjuliodaniel.github.io/r7de-apt/r7de-archive-keyring-forky.deb
+sudo apt install ./r7de-archive-keyring-forky.deb
+sudo apt update && sudo apt install r7de-full
+```
+
 ## Instalar en Ubuntu 26.04 LTS
 
 Ubuntu usa la suite `resolute`, separada de `trixie`. Los paquetes salen de
@@ -78,8 +91,8 @@ Versiones: `0.1.N`, donde N es la etapa del plan que trae los cambios.
 
 Desde ahora la clave privada vive solo en la máquina de Julio. Los paquetes
 nuevos llegan a `entrante/` (apt no la mira) y se publican con lo que sigue
-(cada .deb va a la suite que dice su versión; con `SUITES=resolute` o
-`SUITES=trixie` se rearma y firma solo el índice de esa suite):
+(cada .deb va a la suite que dice su versión; con `SUITES=resolute`,
+`SUITES=forky` o `SUITES=trixie` se rearma y firma solo el índice de esa suite):
 
 ```sh
 export GNUPGHOME=~/.r7de-gnupg
@@ -96,13 +109,13 @@ pendientes, es `docs/desarrollo.md` de r7de (secciones 5, 7 y 8).
 
 | Rama | Qué cambia en `publicar-entrante.sh` |
 |---|---|
-| `main` | suites `trixie` (alias `stable`) y `resolute`, amd64: es lo que sirve Pages |
+| `main` | suites `trixie` (alias `stable`), `resolute` y `forky`, amd64: es lo que sirve Pages |
 | `forky` | suma la suite `forky` en el mismo `pool/` (paquetes `N+forky-1`) y `r7de-archive-keyring-forky.deb` |
 | `arm64` | suma `binary-arm64` a la suite `trixie` |
 | `ubuntu-26.04` | suma la suite `resolute` (Ubuntu 26.04 LTS) en el mismo `pool/` (paquetes `N+ubuntu26.04-1`) y `r7de-archive-keyring-ubuntu26.04.deb` |
 
 Pages sirve `main`: las ramas solo tienen el script y el README. Para
-publicar forky o arm64, primero se lleva el script a `main` (merge de la
+publicar arm64, primero se lleva el script a `main` (merge de la
 rama). Con el `pool/` de hoy, el script de cualquiera de las ramas deja
 `dists/trixie` igual que ahora.
 
