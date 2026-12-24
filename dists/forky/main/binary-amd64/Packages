@@ -633,17 +633,17 @@ Description: Escritorio R7DE completo: sesión, apps propias y programas recomen
  el Visualizador de fotos propio no abre.
 
 Package: r7de-greeter
-Version: 0.1.85+forky-1
+Version: 0.1.85+forky-2
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 6063
 Depends: greetd, libc6 (>= 2.43), libpam-modules, libpam-runtime, libpam0g (>= 0.99.7.1), libxkbcommon0 (>= 0.5.0)
 Recommends: r7de-comp (>= 0.1.73)
-Filename: pool/main/r/r7de-greeter/r7de-greeter_0.1.85+forky-1_amd64.deb
-Size: 1951276
-MD5sum: eddc3ede091c0d16b01259a32335622f
-SHA1: 6ce8f51599a4d8645043360dffc21b7316a02afb
-SHA256: b31ba841b462a78251ab177cd40ec980e9a8606c4e51e6d1bd80dd5a2891663c
+Filename: pool/main/r/r7de-greeter/r7de-greeter_0.1.85+forky-2_amd64.deb
+Size: 1950924
+MD5sum: 6720fb2e42283d24fa8d6c45f7c3fd45
+SHA1: a583a1b8a173649691ad464ca595e483b180adc0
+SHA256: d9e7645982f2fd478cf90f22e4020c8f4b1dba93b28397b44caf1bb5444a8b1e
 Section: x11
 Priority: optional
 Description: Inicio y bloqueo de sesión de R7DE

@@ -2,19 +2,19 @@ Origin: R7DE
 Label: R7DE
 Suite: forky
 Codename: forky
-Date: Thu, 24 Dec 2026 19:52:55 UTC
+Date: Thu, 24 Dec 2026 20:53:59 UTC
 Architectures: amd64
 Components: main
 Description: Escritorio R7DE para Debian 14 (forky)
 MD5Sum:
- ffebf7d4e5fb67af202062cd7d018d22 35417 main/binary-amd64/Packages
- 5dfbc0367932677a862a4bd0c5a4ca45 12199 main/binary-amd64/Packages.gz
+ a94f69db057cf5f1794dd344c01973e9 35417 main/binary-amd64/Packages
+ a2439cbdc63704d78d09e1ad09adfc0a 12205 main/binary-amd64/Packages.gz
  db7cee666ba59a97695bb75f6ac9f6b8 128 main/binary-amd64/Release
 SHA1:
- b5b14622c71fef1860e3038aa6cd2985b31b7c8b 35417 main/binary-amd64/Packages
- 0168788f3c74c70139515ae657578c97a8bb731f 12199 main/binary-amd64/Packages.gz
+ 281793855b85b9fce4d7c98a32a534ec576f3869 35417 main/binary-amd64/Packages
+ f94ffce831afca7cf32abb52e5c4e18005fdc4c7 12205 main/binary-amd64/Packages.gz
  8625d5747e3ac90d9efcb7deab560fb5365413ea 128 main/binary-amd64/Release
 SHA256:
- 415ee20f72eeba23887898d4757cd1e1df34060542e8d2e40bf6287e3a4d26b1 35417 main/binary-amd64/Packages
- 077b680fb4d8388c11a76ae49124d578380a92eb548b8fbead17402ccd47a740 12199 main/binary-amd64/Packages.gz
+ ca1c0d473d2d2ae7992acca4e86769ed29a75c922d45a50a11c1646f86b86e12 35417 main/binary-amd64/Packages
+ 13abd63ccefb10c40aae1cf3abb40a06da647370b45be9b80065956de91ae239 12205 main/binary-amd64/Packages.gz
  ee1ab1e4a82ad436763f0832b233819fef52726a770170b95a76da30f1de5ac6 128 main/binary-amd64/Release
