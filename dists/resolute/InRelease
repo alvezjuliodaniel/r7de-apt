@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: R7DE
+Label: R7DE
+Suite: resolute
+Codename: resolute
+Date: Thu, 24 Dec 2026 15:44:53 UTC
+Architectures: amd64
+Components: main
+Description: Escritorio R7DE para Ubuntu 26.04 LTS (resolute)
+MD5Sum:
+ 687bae4052dfd241943a717ff11d521e 35825 main/binary-amd64/Packages
+ 73fde2eef7187d9ec10a600875a3e899 12200 main/binary-amd64/Packages.gz
+ fde7fbcb6e1e3e3aaeba7f5d06480b68 141 main/binary-amd64/Release
+SHA1:
+ 622d7fa0ae7fa7449e0519cb02b8e189d8821628 35825 main/binary-amd64/Packages
+ 43b19b91202c0ae325fe9c028cb0314f1b2d4c73 12200 main/binary-amd64/Packages.gz
+ 542698b74610cd42a0d3161f73b62d8adefa8e19 141 main/binary-amd64/Release
+SHA256:
+ 8ef2d70f057469ae84c496ac7ce896d786e5805b2fe6a033758d60e31e65cc03 35825 main/binary-amd64/Packages
+ f947e562a665f51a5cb295e76346e9f9291b2c1d169e6105a456f0f32caa74a7 12200 main/binary-amd64/Packages.gz
+ b567358c56480c989442749812c5c1f0c5976c67fdba434595ef02dd0c4424bc 141 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ/mA0YOCSH1UwULTpFCjL2S3Vo/AUCay099QAKCRBFCjL2S3Vo
+/PoTAP9V0ela+2qhJcTy4hQn+FMOmNIRcq1A+MwS6Se2Oi6B1QEArIbOJeygk8xH
+rb5S/AgE+QbSSMPc5ogRePGKHcSLaQE=
+=tT2+
+-----END PGP SIGNATURE-----
