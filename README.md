@@ -13,6 +13,8 @@ que lee apt (`dists/`, `pool/`) y la clave pública; el código está en r7de.
 | `r7-mediaplayer` | Reproductor multimedia con Biblioteca y En reproducción (lo instala r7de-apps) |
 | `r7-winrun` | abre programas de Windows (.exe, .msi) con Wine, uno por prefijo (r7de-apps lo recomienda) |
 | `r7-herramientas` | Optimizador, Crear USB de arranque, Restaurar sistema y Copias de seguridad (lo instala r7de-apps) |
+| `r7-admin` | Visor de eventos, Servicios, Monitor de recursos, Información del sistema, Programador de tareas y otras herramientas administrativas (lo instala r7de-apps) |
+| `r7-ayuda` | Ayuda y soporte técnico (lo instala r7de-apps) |
 | `r7-software` | Centro de software para instalar programas (lo instala r7de-apps) |
 | `r7nm-applet`, `r7vol-applet`, `r7energia-applet`, `r7actividades-applet` | íconos de red, volumen, energía y Centro de actividades de la bandeja (los instala r7de) |
 | `r7-bt`, `r7-lector` | Bluetooth y lector de PDF propio (los instala r7de-apps) |
@@ -47,7 +49,7 @@ R7DE Repositorio, ed25519, vence 2029-12-20 (keyring 19, clave fija de Julio)
 ```
 
 Desde 0.1.77 los índices se firman con esta clave (keyring 19); la última
-publicación es 0.1.83. La clave ya no cambia.
+publicación es 0.1.85. La clave ya no cambia.
 
 Para comprobarla: `gpg --show-keys /usr/share/keyrings/r7de-archive-keyring.gpg`.
 
